@@ -8,6 +8,14 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTSIZE: medium
 #EXTGRP:Canais abertos
 https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="cbtv-play:principal" tvg-name="CBTV Play" tvg-logo="https://moobitv.com.br/uploads/f788c5e79fc25b9c4f39620035fb839a.webp" group-title="Canais abertos" content-type="stream",CBTV Play
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
+#EXTINF:-1 tvg-id="redegazeta:principal" tvg-name="Rede Gazeta" tvg-logo="https://moobitv.com.br/uploads/158de0ec0643f23f17a9871574bbedd5.webp" group-title="Canais abertos" content-type="stream",Rede Gazeta
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8
 #EXTINF:-1 tvg-id="tv-brasil:principal" tvg-name="TV brasil" tvg-logo="https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp" group-title="Canais abertos" content-type="stream",TV brasil
 #EXTSIZE: medium
 #EXTGRP:Canais abertos
@@ -28,6 +36,10 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTSIZE: medium
 #EXTGRP:Públicos
 https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="cbtv-play:principal" tvg-name="CBTV Play" tvg-logo="https://moobitv.com.br/uploads/f788c5e79fc25b9c4f39620035fb839a.webp" group-title="Regional" content-type="stream",CBTV Play
+#EXTSIZE: medium
+#EXTGRP:Regional
+https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Regional" content-type="stream",TV Carioca
 #EXTSIZE: medium
 #EXTGRP:Regional
