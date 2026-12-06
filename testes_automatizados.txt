@@ -1,0 +1,16 @@
+test_load_more_until_end (test_projeto.PaginationTests.test_load_more_until_end) ... ok
+test_repeated_pagination_is_partial (test_projeto.PaginationTests.test_repeated_pagination_is_partial) ... ok
+test_login_not_bypassed_and_regions_preserved (test_projeto.StateTests.test_login_not_bypassed_and_regions_preserved) ... ok
+test_m3u_categories_and_vod (test_projeto.StateTests.test_m3u_categories_and_vod) ... ok
+test_missing_but_playing_preserved (test_projeto.StateTests.test_missing_but_playing_preserved) ... ok
+test_missing_six_full_rounds (test_projeto.StateTests.test_missing_six_full_rounds) ... ok
+test_one_good_backup_prevents_removal (test_projeto.StateTests.test_one_good_backup_prevents_removal) ... ok
+test_six_failures_and_return (test_projeto.StateTests.test_six_failures_and_return) ... ok
+test_source_failure_does_not_count (test_projeto.StateTests.test_source_failure_does_not_count) ... ok
+test_success_resets_and_new_added (test_projeto.StateTests.test_success_resets_and_new_added) ... ok
+test_timeout_and_forbidden_reset_streak (test_projeto.StateTests.test_timeout_and_forbidden_reset_streak) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.044s
+
+OK

@@ -1,0 +1,42 @@
+#EXTM3U
+#EXTSIZE: medium
+#EXTINF:-1 tvg-id="awtv:principal" tvg-name="AWTV" tvg-logo="https://moobitv.com.br/uploads/91110179e89709245e975c7adb92646a.webp" group-title="Canais abertos" content-type="stream",AWTV
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="canal-gov:oficial" tvg-name="Canal Gov" tvg-logo="https://moobitv.com.br/uploads/53ca15d60f9d46bb0d2baf594f54c323.webp" group-title="Canais abertos" content-type="stream",Canal Gov
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="tv-brasil:principal" tvg-name="TV brasil" tvg-logo="https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp" group-title="Canais abertos" content-type="stream",TV brasil
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Canais abertos" content-type="stream",TV Carioca
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-cultura:principal" tvg-name="TV Cultura" tvg-logo="https://moobitv.com.br/uploads/77e88b2abe721e82dec60fe48689dc50.webp" group-title="Canais abertos" content-type="stream",TV Cultura
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="tv-cultura:principal" tvg-name="TV Cultura" tvg-logo="https://moobitv.com.br/uploads/77e88b2abe721e82dec60fe48689dc50.webp" group-title="Infantil" content-type="stream",TV Cultura
+#EXTSIZE: medium
+#EXTGRP:Infantil
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="canal-gov:oficial" tvg-name="Canal Gov" tvg-logo="https://moobitv.com.br/uploads/53ca15d60f9d46bb0d2baf594f54c323.webp" group-title="Públicos" content-type="stream",Canal Gov
+#EXTSIZE: medium
+#EXTGRP:Públicos
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Regional" content-type="stream",TV Carioca
+#EXTSIZE: medium
+#EXTGRP:Regional
+https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 tvg-id="awtv:principal" tvg-name="AWTV" tvg-logo="https://moobitv.com.br/uploads/91110179e89709245e975c7adb92646a.webp" group-title="Variedades" content-type="stream",AWTV
+#EXTSIZE: medium
+#EXTGRP:Variedades
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Variedades" content-type="stream",TV Carioca
+#EXTSIZE: medium
+#EXTGRP:Variedades
+https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8

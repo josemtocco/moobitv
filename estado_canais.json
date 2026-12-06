@@ -1,0 +1,3919 @@
+{
+  "version": 1,
+  "entries": {
+    "agro-mais:agro-mais-9e96d3e859d1": {
+      "id": "agro-mais:agro-mais-9e96d3e859d1",
+      "slug": "agro-mais",
+      "title": "Agro+",
+      "channel_title": "Agro+",
+      "kind": "channel",
+      "categories": [
+        "Agronegócio",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/47b5187e1e74bf57024a405d2517304a.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162557.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/152570.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162556.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140815.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147461.m3u8"
+      ],
+      "number": 76,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540564+00:00",
+      "first_seen": "2026-12-06T13:51:22.572316+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162557.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975823+00:00"
+    },
+    "awtv:principal": {
+      "id": "awtv:principal",
+      "slug": "awtv",
+      "title": "AWTV",
+      "channel_title": "AWTV",
+      "kind": "channel",
+      "categories": [
+        "Variedades",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/91110179e89709245e975c7adb92646a.webp",
+      "urls": [
+        "https://awtv.nuvemplay.live/hls/stream.m3u8"
+      ],
+      "number": 62,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T14:09:36.975845+00:00",
+      "first_seen": "2026-12-06T13:51:22.572364+00:00",
+      "missing_runs": 0,
+      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+      "status": "tocando",
+      "checked_at": "2026-12-06T14:09:36.975847+00:00"
+    },
+    "band:principal": {
+      "id": "band:principal",
+      "slug": "band",
+      "title": "Band",
+      "channel_title": "Band",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/b4a0912b290932f2389443c17b5b86dd.webp",
+      "urls": [
+        "https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8"
+      ],
+      "number": 13,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540605+00:00",
+      "first_seen": "2026-12-06T13:51:22.572396+00:00",
+      "missing_runs": 0,
+      "url": "https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975865+00:00"
+    },
+    "canal-do-boi:canal-do-boi-d6493a46343e": {
+      "id": "canal-do-boi:canal-do-boi-d6493a46343e",
+      "slug": "canal-do-boi",
+      "title": "Canal do Boi",
+      "channel_title": "Canal do Boi",
+      "kind": "channel",
+      "categories": [
+        "Agronegócio",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/04980002ac2384ce40889ccfb13b530a.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162810.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162811.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83533.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140939.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140987.m3u8"
+      ],
+      "number": 77,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540625+00:00",
+      "first_seen": "2026-12-06T13:51:22.572424+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162811.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975881+00:00"
+    },
+    "canal-gov:oficial": {
+      "id": "canal-gov:oficial",
+      "slug": "canal-gov",
+      "title": "Canal Gov",
+      "channel_title": "Canal Gov",
+      "kind": "channel",
+      "categories": [
+        "Públicos",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/53ca15d60f9d46bb0d2baf594f54c323.webp",
+      "urls": [
+        "https://canalgov-stream.ebc.com.br/index.m3u8"
+      ],
+      "number": 6,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T14:09:36.975894+00:00",
+      "first_seen": "2026-12-06T13:51:22.572450+00:00",
+      "missing_runs": 0,
+      "url": "https://canalgov-stream.ebc.com.br/index.m3u8",
+      "status": "tocando",
+      "checked_at": "2026-12-06T14:09:36.975896+00:00"
+    },
+    "canal-rural:canal-rural-5e640abefbaa": {
+      "id": "canal-rural:canal-rural-5e640abefbaa",
+      "slug": "canal-rural",
+      "title": "Canal Rural",
+      "channel_title": "Canal Rural",
+      "kind": "channel",
+      "categories": [
+        "Agronegócio",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/f37b847dc3b09cc1758ee419c37bf11e.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/142027.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/150349.m3u8"
+      ],
+      "number": 78,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540659+00:00",
+      "first_seen": "2026-12-06T13:51:22.572467+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/142027.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975910+00:00"
+    },
+    "cbtv-play:principal": {
+      "id": "cbtv-play:principal",
+      "slug": "cbtv-play",
+      "title": "CBTV Play",
+      "channel_title": "CBTV Play",
+      "kind": "channel",
+      "categories": [
+        "Regional",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/f788c5e79fc25b9c4f39620035fb839a.webp",
+      "urls": [
+        "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8"
+      ],
+      "number": 63,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540674+00:00",
+      "first_seen": "2026-12-06T13:51:22.572484+00:00",
+      "missing_runs": 0,
+      "url": "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975922+00:00"
+    },
+    "cnn-brasil:principal": {
+      "id": "cnn-brasil:principal",
+      "slug": "cnn-brasil",
+      "title": "CNN Brasil",
+      "channel_title": "CNN Brasil",
+      "kind": "channel",
+      "categories": [
+        "Notícias",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/208013f625aee99fc5825db5329989af.webp",
+      "urls": [
+        "https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8"
+      ],
+      "number": 201,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540688+00:00",
+      "first_seen": "2026-12-06T13:51:22.572500+00:00",
+      "missing_runs": 0,
+      "url": "https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975934+00:00"
+    },
+    "futura:futura-6d7ee145069f": {
+      "id": "futura:futura-6d7ee145069f",
+      "slug": "futura",
+      "title": "Futura",
+      "channel_title": "Futura",
+      "kind": "channel",
+      "categories": [
+        "Educação",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/d0f706926763aaa63f75aafddbefadcf.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162795.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162794.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83562.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147460.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147569.m3u8"
+      ],
+      "number": 79,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540706+00:00",
+      "first_seen": "2026-12-06T13:51:22.572516+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162795.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975948+00:00"
+    },
+    "globo:globo-d9fb31f62af6": {
+      "id": "globo:globo-d9fb31f62af6",
+      "slug": "globo",
+      "title": "Globo SP",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83510.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/151058.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83569.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147389.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147388.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "São Paulo",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540724+00:00",
+      "first_seen": "2026-12-06T13:51:22.572536+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975963+00:00"
+    },
+    "globo:globo-39c5ef52ba94": {
+      "id": "globo:globo-39c5ef52ba94",
+      "slug": "globo",
+      "title": "Globo Araxá MG",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162709.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162710.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162708.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "Araxá",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540740+00:00",
+      "first_seen": "2026-12-06T13:51:22.572554+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162709.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975977+00:00"
+    },
+    "globo:globo-40f99dd3d4eb": {
+      "id": "globo:globo-40f99dd3d4eb",
+      "slug": "globo",
+      "title": "Globo Bahia Salvador",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/132027.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83644.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147392.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147391.m3u8"
+      ],
+      "number": 8,
+      "state": "BA",
+      "city": "Salvador",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540758+00:00",
+      "first_seen": "2026-12-06T13:51:22.572572+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.975991+00:00"
+    },
+    "globo:globo-498cdc55f6a4": {
+      "id": "globo:globo-498cdc55f6a4",
+      "slug": "globo",
+      "title": "Globo Brasilia",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/154000.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83564.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147396.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147395.m3u8"
+      ],
+      "number": 8,
+      "state": "DF",
+      "city": "Brasília",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540776+00:00",
+      "first_seen": "2026-12-06T13:51:22.572591+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976004+00:00"
+    },
+    "globo:globo-2b6ae43a9e8e": {
+      "id": "globo:globo-2b6ae43a9e8e",
+      "slug": "globo",
+      "title": "Globo EPTV Campinas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83503.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83504.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147371.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147370.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Campinas",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540793+00:00",
+      "first_seen": "2026-12-06T13:51:22.572608+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976018+00:00"
+    },
+    "globo:globo-99e2a10685a8": {
+      "id": "globo:globo-99e2a10685a8",
+      "slug": "globo",
+      "title": "Globo EPTV Central Sao Carlos",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162804.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83515.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83549.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "São Carlos",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540809+00:00",
+      "first_seen": "2026-12-06T13:51:22.572625+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162804.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976031+00:00"
+    },
+    "globo:globo-f2826ff6db3f": {
+      "id": "globo:globo-f2826ff6db3f",
+      "slug": "globo",
+      "title": "Globo EPTV Ribeirao Preto",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83514.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83434.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165432.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Ribeirão Preto",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540825+00:00",
+      "first_seen": "2026-12-06T13:51:22.572640+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83514.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976043+00:00"
+    },
+    "globo:globo-f147de96bc96": {
+      "id": "globo:globo-f147de96bc96",
+      "slug": "globo",
+      "title": "Globo EPTV Sul de Minas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83516.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162812.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/284490.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540840+00:00",
+      "first_seen": "2026-12-06T13:51:22.572659+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83516.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976055+00:00"
+    },
+    "globo:globo-481125de4353": {
+      "id": "globo:globo-481125de4353",
+      "slug": "globo",
+      "title": "Globo Integração Divinópolis",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162717.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/151322.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "Divinópolis",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540856+00:00",
+      "first_seen": "2026-12-06T13:51:22.572675+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976067+00:00"
+    },
+    "globo:globo-cc0d364f70d0": {
+      "id": "globo:globo-cc0d364f70d0",
+      "slug": "globo",
+      "title": "Globo Inter TV Alto Litoral",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162706.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162707.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162705.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147406.m3u8"
+      ],
+      "number": 8,
+      "state": "RJ",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540873+00:00",
+      "first_seen": "2026-12-06T13:51:22.572691+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162707.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976080+00:00"
+    },
+    "globo:globo-0e9a018fccc1": {
+      "id": "globo:globo-0e9a018fccc1",
+      "slug": "globo",
+      "title": "Globo Inter TV Cabugi Natal",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162785.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162784.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147407.m3u8"
+      ],
+      "number": 8,
+      "state": "RN",
+      "city": "Natal",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540887+00:00",
+      "first_seen": "2026-12-06T13:51:22.572706+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162785.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976092+00:00"
+    },
+    "globo:globo-37f6c8437a21": {
+      "id": "globo:globo-37f6c8437a21",
+      "slug": "globo",
+      "title": "Globo Inter TV dos Vales",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162712.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540902+00:00",
+      "first_seen": "2026-12-06T13:51:22.572723+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976104+00:00"
+    },
+    "globo:globo-eda93ea9f755": {
+      "id": "globo:globo-eda93ea9f755",
+      "slug": "globo",
+      "title": "Globo Inter TV Serra Mar",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/150156.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/150157.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/164591.m3u8"
+      ],
+      "number": 8,
+      "state": "RJ",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540916+00:00",
+      "first_seen": "2026-12-06T13:51:22.572737+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/150157.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976116+00:00"
+    },
+    "globo:globo-3c1a136c3eb5": {
+      "id": "globo:globo-3c1a136c3eb5",
+      "slug": "globo",
+      "title": "Globo MG Inter TV Grande Minas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165440.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165439.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162674.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540932+00:00",
+      "first_seen": "2026-12-06T13:51:22.572752+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/165440.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976128+00:00"
+    },
+    "globo:globo-a9bb3ea7e82c": {
+      "id": "globo:globo-a9bb3ea7e82c",
+      "slug": "globo",
+      "title": "Globo Minas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162792.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83565.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147375.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147374.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "Belo Horizonte",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540948+00:00",
+      "first_seen": "2026-12-06T13:51:22.572767+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976140+00:00"
+    },
+    "globo:globo-3818b485c675": {
+      "id": "globo:globo-3818b485c675",
+      "slug": "globo",
+      "title": "Globo Nordeste Recife",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162790.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83567.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147377.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147376.m3u8"
+      ],
+      "number": 8,
+      "state": "PE",
+      "city": "Recife",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540966+00:00",
+      "first_seen": "2026-12-06T13:51:22.572783+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976154+00:00"
+    },
+    "globo:globo-fe78b1e1a316": {
+      "id": "globo:globo-fe78b1e1a316",
+      "slug": "globo",
+      "title": "Globo NSC TV Blumenau",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83489.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147670.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147410.m3u8"
+      ],
+      "number": 8,
+      "state": "SC",
+      "city": "Blumenau",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540981+00:00",
+      "first_seen": "2026-12-06T13:51:22.572800+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976167+00:00"
+    },
+    "globo:globo-c4a6e16eb2d6": {
+      "id": "globo:globo-c4a6e16eb2d6",
+      "slug": "globo",
+      "title": "Globo NSC TV Centro Oeste",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/193334.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/126115.m3u8"
+      ],
+      "number": 8,
+      "state": "SC",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.540996+00:00",
+      "first_seen": "2026-12-06T13:51:22.572815+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976179+00:00"
+    },
+    "globo:globo-71d0368b87bd": {
+      "id": "globo:globo-71d0368b87bd",
+      "slug": "globo",
+      "title": "Globo NSC TV Chapeco",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147411.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162714.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162715.m3u8"
+      ],
+      "number": 8,
+      "state": "SC",
+      "city": "Chapecó",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541011+00:00",
+      "first_seen": "2026-12-06T13:51:22.572831+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147411.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976191+00:00"
+    },
+    "globo:globo-0fe5e9285011": {
+      "id": "globo:globo-0fe5e9285011",
+      "slug": "globo",
+      "title": "Globo NSC TV Criciúma",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162771.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162789.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147412.m3u8"
+      ],
+      "number": 8,
+      "state": "SC",
+      "city": "Criciúma",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541027+00:00",
+      "first_seen": "2026-12-06T13:51:22.572846+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162771.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976203+00:00"
+    },
+    "globo:globo-d0456e1f75fb": {
+      "id": "globo:globo-d0456e1f75fb",
+      "slug": "globo",
+      "title": "Globo NSC TV Florianópolis",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83500.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162775.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162777.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147380.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147379.m3u8"
+      ],
+      "number": 8,
+      "state": "SC",
+      "city": "Florianópolis",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541047+00:00",
+      "first_seen": "2026-12-06T13:51:22.572861+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83500.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976217+00:00"
+    },
+    "globo:globo-1697b41d21a1": {
+      "id": "globo:globo-1697b41d21a1",
+      "slug": "globo",
+      "title": "Globo NSC TV Joinville",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162718.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162719.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147413.m3u8"
+      ],
+      "number": 8,
+      "state": "SC",
+      "city": "Joinville",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541063+00:00",
+      "first_seen": "2026-12-06T13:51:22.572877+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162718.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976230+00:00"
+    },
+    "globo:globo-f525ca90231c": {
+      "id": "globo:globo-f525ca90231c",
+      "slug": "globo",
+      "title": "Globo PB TV Paraíba",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8"
+      ],
+      "number": 8,
+      "state": "PB",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541077+00:00",
+      "first_seen": "2026-12-06T13:51:22.572891+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976241+00:00"
+    },
+    "globo:globo-e103377ce58e": {
+      "id": "globo:globo-e103377ce58e",
+      "slug": "globo",
+      "title": "Globo PE Asa Branca",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/151324.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/152922.m3u8"
+      ],
+      "number": 8,
+      "state": "PE",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541092+00:00",
+      "first_seen": "2026-12-06T13:51:22.572905+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/151324.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976252+00:00"
+    },
+    "globo:globo-2315d975f4b0": {
+      "id": "globo:globo-2315d975f4b0",
+      "slug": "globo",
+      "title": "Globo RBS TV Caxias do Sul",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83333.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83438.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147414.m3u8"
+      ],
+      "number": 8,
+      "state": "RS",
+      "city": "Caxias do Sul",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541107+00:00",
+      "first_seen": "2026-12-06T13:51:22.572919+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83438.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976265+00:00"
+    },
+    "globo:globo-8b2cc2a23fcd": {
+      "id": "globo:globo-8b2cc2a23fcd",
+      "slug": "globo",
+      "title": "Globo RBS TV Cruz Alta",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165433.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83579.m3u8"
+      ],
+      "number": 8,
+      "state": "RS",
+      "city": "Cruz Alta",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541121+00:00",
+      "first_seen": "2026-12-06T13:51:22.572934+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/165433.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976276+00:00"
+    },
+    "globo:globo-b16ba8a31e4a": {
+      "id": "globo:globo-b16ba8a31e4a",
+      "slug": "globo",
+      "title": "Globo RBS TV Passo Fundo",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162803.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162761.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/154680.m3u8"
+      ],
+      "number": 8,
+      "state": "RS",
+      "city": "Passo Fundo",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541137+00:00",
+      "first_seen": "2026-12-06T13:51:22.572948+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162803.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976288+00:00"
+    },
+    "globo:globo-8ad5a98f7737": {
+      "id": "globo:globo-8ad5a98f7737",
+      "slug": "globo",
+      "title": "Globo RBS TV Pelotas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/86691.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/86690.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147415.m3u8"
+      ],
+      "number": 8,
+      "state": "RS",
+      "city": "Pelotas",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541152+00:00",
+      "first_seen": "2026-12-06T13:51:22.572963+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/86691.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976300+00:00"
+    },
+    "globo:globo-88ad91defac4": {
+      "id": "globo:globo-88ad91defac4",
+      "slug": "globo",
+      "title": "Globo RBS TV Porto Alegre",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/154096.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83611.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147382.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147381.m3u8"
+      ],
+      "number": 8,
+      "state": "RS",
+      "city": "Porto Alegre",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541169+00:00",
+      "first_seen": "2026-12-06T13:51:22.572979+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976312+00:00"
+    },
+    "globo:globo-b06e2d24f584": {
+      "id": "globo:globo-b06e2d24f584",
+      "slug": "globo",
+      "title": "Globo RBS TV Santa Maria",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147416.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/287472.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/287471.m3u8"
+      ],
+      "number": 8,
+      "state": "RS",
+      "city": "Santa Maria",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541208+00:00",
+      "first_seen": "2026-12-06T13:51:22.572996+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147416.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976324+00:00"
+    },
+    "globo:globo-cf8ff4490778": {
+      "id": "globo:globo-cf8ff4490778",
+      "slug": "globo",
+      "title": "Globo Rede Amazônica Manaus",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162793.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147417.m3u8"
+      ],
+      "number": 8,
+      "state": "AM",
+      "city": "Manaus",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541227+00:00",
+      "first_seen": "2026-12-06T13:51:22.573011+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976336+00:00"
+    },
+    "globo:globo-6a2e5e28f5c3": {
+      "id": "globo:globo-6a2e5e28f5c3",
+      "slug": "globo",
+      "title": "Globo Rede Amazonica Porto Velho",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/163693.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/152928.m3u8"
+      ],
+      "number": 8,
+      "state": "RO",
+      "city": "Porto Velho",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541242+00:00",
+      "first_seen": "2026-12-06T13:51:22.573027+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/163693.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976348+00:00"
+    },
+    "globo:globo-16b1485c2c3f": {
+      "id": "globo:globo-16b1485c2c3f",
+      "slug": "globo",
+      "title": "Globo Rede Amazônica Rio Branco",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/163694.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/152927.m3u8"
+      ],
+      "number": 8,
+      "state": "AC",
+      "city": "Rio Branco",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541257+00:00",
+      "first_seen": "2026-12-06T13:51:22.573041+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/163694.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976359+00:00"
+    },
+    "globo:globo-1fa3b4ad2bf3": {
+      "id": "globo:globo-1fa3b4ad2bf3",
+      "slug": "globo",
+      "title": "Globo Rede Amazônica Rondônia",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165434.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162734.m3u8"
+      ],
+      "number": 8,
+      "state": "RO",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541271+00:00",
+      "first_seen": "2026-12-06T13:51:22.573056+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/165434.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976370+00:00"
+    },
+    "globo:globo-6c727b59aa56": {
+      "id": "globo:globo-6c727b59aa56",
+      "slug": "globo",
+      "title": "Globo Rede Boa Vista",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162683.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162554.m3u8"
+      ],
+      "number": 8,
+      "state": "RR",
+      "city": "Boa Vista",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541286+00:00",
+      "first_seen": "2026-12-06T13:51:22.573086+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162683.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976385+00:00"
+    },
+    "globo:globo-440ac0819617": {
+      "id": "globo:globo-440ac0819617",
+      "slug": "globo",
+      "title": "Globo Rede Macapá",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162685.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162723.m3u8"
+      ],
+      "number": 8,
+      "state": "AP",
+      "city": "Macapá",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541301+00:00",
+      "first_seen": "2026-12-06T13:51:22.573101+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162685.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976396+00:00"
+    },
+    "globo:globo-060f1aba36a0": {
+      "id": "globo:globo-060f1aba36a0",
+      "slug": "globo",
+      "title": "Globo RJ",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83502.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83568.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147385.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147384.m3u8"
+      ],
+      "number": 8,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541318+00:00",
+      "first_seen": "2026-12-06T13:51:22.573128+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976410+00:00"
+    },
+    "globo:globo-a6b0aed88cb5": {
+      "id": "globo:globo-a6b0aed88cb5",
+      "slug": "globo",
+      "title": "Globo RPC Cascavel",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83298.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83289.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Cascavel",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541345+00:00",
+      "first_seen": "2026-12-06T13:51:22.573150+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976422+00:00"
+    },
+    "globo:globo-9609d4497295": {
+      "id": "globo:globo-9609d4497295",
+      "slug": "globo",
+      "title": "Globo RPC Curitiba",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83493.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/154280.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147387.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147386.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Curitiba",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541377+00:00",
+      "first_seen": "2026-12-06T13:51:22.573166+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83493.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976435+00:00"
+    },
+    "globo:globo-a36f2470e69f": {
+      "id": "globo:globo-a36f2470e69f",
+      "slug": "globo",
+      "title": "Globo RPC Foz do Iguaçu",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/86705.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/86704.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147418.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Foz do Iguaçu",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541398+00:00",
+      "first_seen": "2026-12-06T13:51:22.573181+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/86705.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976447+00:00"
+    },
+    "globo:globo-7602ca442f45": {
+      "id": "globo:globo-7602ca442f45",
+      "slug": "globo",
+      "title": "Globo RPC Londrina",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Londrina",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541414+00:00",
+      "first_seen": "2026-12-06T13:51:22.573222+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976458+00:00"
+    },
+    "globo:globo-8ff8065849a8": {
+      "id": "globo:globo-8ff8065849a8",
+      "slug": "globo",
+      "title": "Globo RPC Maringa",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162703.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162704.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147419.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Maringá",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541430+00:00",
+      "first_seen": "2026-12-06T13:51:22.573246+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162703.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976470+00:00"
+    },
+    "globo:globo-db54a5eaccb0": {
+      "id": "globo:globo-db54a5eaccb0",
+      "slug": "globo",
+      "title": "Globo RPC Ponta Grossa",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162699.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162698.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147420.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Ponta Grossa",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541454+00:00",
+      "first_seen": "2026-12-06T13:51:22.573270+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162699.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976482+00:00"
+    },
+    "globo:globo-d1d339a2f1f9": {
+      "id": "globo:globo-d1d339a2f1f9",
+      "slug": "globo",
+      "title": "Globo RPC TV Paranavai",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162721.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162722.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Paranavaí",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541483+00:00",
+      "first_seen": "2026-12-06T13:51:22.573285+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162721.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976496+00:00"
+    },
+    "globo:globo-372f4b856dec": {
+      "id": "globo:globo-372f4b856dec",
+      "slug": "globo",
+      "title": "Globo TV Anhanguera Goiás",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162787.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83642.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147405.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147404.m3u8"
+      ],
+      "number": 8,
+      "state": "GO",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541503+00:00",
+      "first_seen": "2026-12-06T13:51:22.573301+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976509+00:00"
+    },
+    "globo:globo-6534887a518e": {
+      "id": "globo:globo-6534887a518e",
+      "slug": "globo",
+      "title": "Globo TV Anhanguera Palmas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/339235.m3u8"
+      ],
+      "number": 8,
+      "state": "TO",
+      "city": "Palmas",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541518+00:00",
+      "first_seen": "2026-12-06T13:51:22.573317+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/339235.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976521+00:00"
+    },
+    "globo:globo-bfb7a66cba16": {
+      "id": "globo:globo-bfb7a66cba16",
+      "slug": "globo",
+      "title": "Globo TV Asa Branca Caruaru",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147421.m3u8"
+      ],
+      "number": 8,
+      "state": "PE",
+      "city": "Caruaru",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541533+00:00",
+      "first_seen": "2026-12-06T13:51:22.573331+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147421.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976533+00:00"
+    },
+    "globo:globo-83946cb6c5c3": {
+      "id": "globo:globo-83946cb6c5c3",
+      "slug": "globo",
+      "title": "Globo TV Cabo Branco",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/153908.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83590.m3u8"
+      ],
+      "number": 8,
+      "state": "PB",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541554+00:00",
+      "first_seen": "2026-12-06T13:51:22.573345+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976545+00:00"
+    },
+    "globo:globo-6de9bcc4866d": {
+      "id": "globo:globo-6de9bcc4866d",
+      "slug": "globo",
+      "title": "Globo TV Centro America Cuiabá",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162752.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162751.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140943.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147369.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147368.m3u8"
+      ],
+      "number": 8,
+      "state": "PR",
+      "city": "Cuiabá",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541572+00:00",
+      "first_seen": "2026-12-06T13:51:22.573362+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162752.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976558+00:00"
+    },
+    "globo:globo-d72e93c471f8": {
+      "id": "globo:globo-d72e93c471f8",
+      "slug": "globo",
+      "title": "Globo TV Clube Teresina",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162749.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147728.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83508.m3u8"
+      ],
+      "number": 8,
+      "state": "PI",
+      "city": "Teresina",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541588+00:00",
+      "first_seen": "2026-12-06T13:51:22.573378+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162749.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976571+00:00"
+    },
+    "globo:globo-6520b97b9963": {
+      "id": "globo:globo-6520b97b9963",
+      "slug": "globo",
+      "title": "Globo TV Diario Mogi das Cruzes",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83313.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162746.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Mogi das Cruzes",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541603+00:00",
+      "first_seen": "2026-12-06T13:51:22.573394+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976583+00:00"
+    },
+    "globo:globo-396465cce09a": {
+      "id": "globo:globo-396465cce09a",
+      "slug": "globo",
+      "title": "Globo TV Fronteira Presidente Prudente",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162673.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162672.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Presidente Prudente",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541618+00:00",
+      "first_seen": "2026-12-06T13:51:22.573408+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162673.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976594+00:00"
+    },
+    "globo:globo-cf2208915b7b": {
+      "id": "globo:globo-cf2208915b7b",
+      "slug": "globo",
+      "title": "Globo TV Gazeta Alagoas",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162692.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162691.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/139482.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147422.m3u8"
+      ],
+      "number": 8,
+      "state": "AL",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541633+00:00",
+      "first_seen": "2026-12-06T13:51:22.573424+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162692.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976607+00:00"
+    },
+    "globo:globo-1df41d1f871b": {
+      "id": "globo:globo-1df41d1f871b",
+      "slug": "globo",
+      "title": "Globo TV Gazeta ES Sul",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162688.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162687.m3u8"
+      ],
+      "number": 8,
+      "state": "ES",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541647+00:00",
+      "first_seen": "2026-12-06T13:51:22.573439+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162688.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976619+00:00"
+    },
+    "globo:globo-bebb9d4a7d8a": {
+      "id": "globo:globo-bebb9d4a7d8a",
+      "slug": "globo",
+      "title": "Globo TV Gazeta ES Vitoria",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162686.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162684.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147408.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147401.m3u8"
+      ],
+      "number": 8,
+      "state": "ES",
+      "city": "Vitória",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541666+00:00",
+      "first_seen": "2026-12-06T13:51:22.573455+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162686.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976631+00:00"
+    },
+    "globo:globo-f3fe0f582fcf": {
+      "id": "globo:globo-f3fe0f582fcf",
+      "slug": "globo",
+      "title": "Globo TV Integracao Juiz de Fora",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162682.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162681.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147424.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "Juiz de Fora",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541683+00:00",
+      "first_seen": "2026-12-06T13:51:22.573471+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162682.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976643+00:00"
+    },
+    "globo:globo-0b6dc86b423a": {
+      "id": "globo:globo-0b6dc86b423a",
+      "slug": "globo",
+      "title": "Globo TV Integracao Uberaba",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83401.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83205.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83381.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "Uberaba",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541698+00:00",
+      "first_seen": "2026-12-06T13:51:22.573485+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83401.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976656+00:00"
+    },
+    "globo:globo-c02c4d16157e": {
+      "id": "globo:globo-c02c4d16157e",
+      "slug": "globo",
+      "title": "Globo TV Integracao Uberlandia",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162697.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162694.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162760.m3u8"
+      ],
+      "number": 8,
+      "state": "MG",
+      "city": "Uberlândia",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541714+00:00",
+      "first_seen": "2026-12-06T13:51:22.573500+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162694.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976668+00:00"
+    },
+    "globo:globo-28664f58c0f4": {
+      "id": "globo:globo-28664f58c0f4",
+      "slug": "globo",
+      "title": "Globo TV Liberal Belém",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83506.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162744.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83649.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147394.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147393.m3u8"
+      ],
+      "number": 8,
+      "state": "PA",
+      "city": "Belém",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541731+00:00",
+      "first_seen": "2026-12-06T13:51:22.573515+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83506.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976681+00:00"
+    },
+    "globo:globo-19ad7dac9bbf": {
+      "id": "globo:globo-19ad7dac9bbf",
+      "slug": "globo",
+      "title": "Globo TV Mirante Cocais",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162783.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162720.m3u8"
+      ],
+      "number": 8,
+      "state": "MA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541746+00:00",
+      "first_seen": "2026-12-06T13:51:22.573530+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162783.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976692+00:00"
+    },
+    "globo:globo-4928c31b1aad": {
+      "id": "globo:globo-4928c31b1aad",
+      "slug": "globo",
+      "title": "Globo TV Mirante São Luís",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83498.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162742.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147398.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147397.m3u8"
+      ],
+      "number": 8,
+      "state": "MA",
+      "city": "São Luís",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541762+00:00",
+      "first_seen": "2026-12-06T13:51:22.573546+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83498.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976705+00:00"
+    },
+    "globo:globo-2a04c402ed44": {
+      "id": "globo:globo-2a04c402ed44",
+      "slug": "globo",
+      "title": "Globo TV Morena MS",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83479.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162733.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147400.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147399.m3u8"
+      ],
+      "number": 8,
+      "state": "MS",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541778+00:00",
+      "first_seen": "2026-12-06T13:51:22.573561+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83479.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976718+00:00"
+    },
+    "globo:globo-2cfeffe96737": {
+      "id": "globo:globo-2cfeffe96737",
+      "slug": "globo",
+      "title": "Globo TV Rio Sul",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83499.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162782.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147425.m3u8"
+      ],
+      "number": 8,
+      "state": "RJ",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541793+00:00",
+      "first_seen": "2026-12-06T13:51:22.573576+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83499.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976729+00:00"
+    },
+    "globo:globo-3d4a6ab5399b": {
+      "id": "globo:globo-3d4a6ab5399b",
+      "slug": "globo",
+      "title": "Globo TV Santa Cruz",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/284945.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147426.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/284944.m3u8"
+      ],
+      "number": 8,
+      "state": "BA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541808+00:00",
+      "first_seen": "2026-12-06T13:51:22.573591+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/284945.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976741+00:00"
+    },
+    "globo:globo-d260fa6f2fed": {
+      "id": "globo:globo-d260fa6f2fed",
+      "slug": "globo",
+      "title": "Globo TV Sergipe Aracaju",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147427.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83460.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83775.m3u8"
+      ],
+      "number": 8,
+      "state": "SE",
+      "city": "Aracaju",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541823+00:00",
+      "first_seen": "2026-12-06T13:51:22.573607+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147427.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976753+00:00"
+    },
+    "globo:globo-8288b4ab6686": {
+      "id": "globo:globo-8288b4ab6686",
+      "slug": "globo",
+      "title": "Globo TV Subae",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162779.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83546.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162750.m3u8"
+      ],
+      "number": 8,
+      "state": "BA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541838+00:00",
+      "first_seen": "2026-12-06T13:51:22.573621+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162779.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976769+00:00"
+    },
+    "globo:globo-7af421c5ba3c": {
+      "id": "globo:globo-7af421c5ba3c",
+      "slug": "globo",
+      "title": "Globo TV Tem Bauru",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162737.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162736.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83652.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Bauru",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541854+00:00",
+      "first_seen": "2026-12-06T13:51:22.573636+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162737.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976781+00:00"
+    },
+    "globo:globo-5235d516b77e": {
+      "id": "globo:globo-5235d516b77e",
+      "slug": "globo",
+      "title": "Globo TV Tem Itapetininga",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Itapetininga",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541868+00:00",
+      "first_seen": "2026-12-06T13:51:22.573653+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976792+00:00"
+    },
+    "globo:globo-63ee1689afb1": {
+      "id": "globo:globo-63ee1689afb1",
+      "slug": "globo",
+      "title": "Globo TV Tem São José do Rio Preto",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162679.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162678.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162680.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "São José do Rio Preto",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541883+00:00",
+      "first_seen": "2026-12-06T13:51:22.573667+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162679.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976805+00:00"
+    },
+    "globo:globo-544cf7a87782": {
+      "id": "globo:globo-544cf7a87782",
+      "slug": "globo",
+      "title": "Globo TV Tem Sorocaba",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162466.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/152579.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83654.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147373.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147372.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Sorocaba",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541900+00:00",
+      "first_seen": "2026-12-06T13:51:22.573683+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/152579.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976818+00:00"
+    },
+    "globo:globo-e0ba0503dbe7": {
+      "id": "globo:globo-e0ba0503dbe7",
+      "slug": "globo",
+      "title": "Globo TV Tribuna Santos",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/150150.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/150151.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83655.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Santos",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541917+00:00",
+      "first_seen": "2026-12-06T13:51:22.573698+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/150150.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976830+00:00"
+    },
+    "globo:globo-965aeccd44eb": {
+      "id": "globo:globo-965aeccd44eb",
+      "slug": "globo",
+      "title": "Globo TV Vanguarda S.J. dos Campos",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140741.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140740.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83656.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541933+00:00",
+      "first_seen": "2026-12-06T13:51:22.573713+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/140741.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976842+00:00"
+    },
+    "globo:globo-858cf6691024": {
+      "id": "globo:globo-858cf6691024",
+      "slug": "globo",
+      "title": "Globo TV Vanguarda Taubate",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169521.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169522.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169520.m3u8"
+      ],
+      "number": 8,
+      "state": "SP",
+      "city": "Taubaté",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541949+00:00",
+      "first_seen": "2026-12-06T13:51:22.573727+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/169521.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976854+00:00"
+    },
+    "globo:globo-f740318f1263": {
+      "id": "globo:globo-f740318f1263",
+      "slug": "globo",
+      "title": "Globo TV Verdes Mares Ceará",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83507.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162741.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83657.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147403.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147402.m3u8"
+      ],
+      "number": 8,
+      "state": "CE",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541966+00:00",
+      "first_seen": "2026-12-06T13:51:22.573742+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83507.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976867+00:00"
+    },
+    "globo:globo-1fc22b3527e3": {
+      "id": "globo:globo-1fc22b3527e3",
+      "slug": "globo",
+      "title": "Globo Verdes Mares Cariri",
+      "channel_title": "Globo",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162711.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162743.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162702.m3u8"
+      ],
+      "number": 8,
+      "state": "CE",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541982+00:00",
+      "first_seen": "2026-12-06T13:51:22.573756+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162711.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976880+00:00"
+    },
+    "jovem-pan-news:principal": {
+      "id": "jovem-pan-news:principal",
+      "slug": "jovem-pan-news",
+      "title": "Jovem Pan News",
+      "channel_title": "Jovem Pan News",
+      "kind": "channel",
+      "categories": [
+        "Notícias",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/1b9c5d278ad3c0c1d94752e4e04c19f9.webp",
+      "urls": [
+        "https://offthesun.net/live/Q95xJg/7gkKXe/165441.m3u8"
+      ],
+      "number": 202,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.541997+00:00",
+      "first_seen": "2026-12-06T13:51:22.573771+00:00",
+      "missing_runs": 0,
+      "url": "https://offthesun.net/live/Q95xJg/7gkKXe/165441.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976892+00:00"
+    },
+    "record:record-388499a1d6c1": {
+      "id": "record:record-388499a1d6c1",
+      "slug": "record",
+      "title": "Record SP",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162663.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/151036.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83613.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147658.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147657.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "São Paulo",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542016+00:00",
+      "first_seen": "2026-12-06T13:51:22.573787+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976909+00:00"
+    },
+    "record:record-70ce871f8a3d": {
+      "id": "record:record-70ce871f8a3d",
+      "slug": "record",
+      "title": "Record",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147667.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147655.m3u8"
+      ],
+      "number": 11,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542031+00:00",
+      "first_seen": "2026-12-06T13:51:22.573807+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147667.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976921+00:00"
+    },
+    "record:record-cfd3e96358f4": {
+      "id": "record:record-cfd3e96358f4",
+      "slug": "record",
+      "title": "Record BA Itapoan",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/163692.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162665.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169528.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147650.m3u8"
+      ],
+      "number": 11,
+      "state": "BA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542049+00:00",
+      "first_seen": "2026-12-06T13:51:22.573823+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/163692.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976934+00:00"
+    },
+    "record:record-53e1556fba61": {
+      "id": "record:record-53e1556fba61",
+      "slug": "record",
+      "title": "Record Bauru",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351572.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "Bauru",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542064+00:00",
+      "first_seen": "2026-12-06T13:51:22.573838+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976945+00:00"
+    },
+    "record:record-84c8c2f081b4": {
+      "id": "record:record-84c8c2f081b4",
+      "slug": "record",
+      "title": "Record Belém",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162769.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162768.m3u8"
+      ],
+      "number": 11,
+      "state": "PA",
+      "city": "Belém",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542079+00:00",
+      "first_seen": "2026-12-06T13:51:22.573853+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976958+00:00"
+    },
+    "record:record-a9ab2eeadbab": {
+      "id": "record:record-a9ab2eeadbab",
+      "slug": "record",
+      "title": "Record Brasília",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165428.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162765.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169518.m3u8"
+      ],
+      "number": 11,
+      "state": "DF",
+      "city": "Brasília",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542095+00:00",
+      "first_seen": "2026-12-06T13:51:22.573868+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976975+00:00"
+    },
+    "record:record-af4cd1283831": {
+      "id": "record:record-af4cd1283831",
+      "slug": "record",
+      "title": "Record Cabralia",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/164593.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147669.m3u8"
+      ],
+      "number": 11,
+      "state": "BA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542110+00:00",
+      "first_seen": "2026-12-06T13:51:22.573884+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/164593.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976986+00:00"
+    },
+    "record:record-54df90c7cee9": {
+      "id": "record:record-54df90c7cee9",
+      "slug": "record",
+      "title": "Record Campinas",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162764.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/157300.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/157298.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "Campinas",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542125+00:00",
+      "first_seen": "2026-12-06T13:51:22.573900+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162764.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.976998+00:00"
+    },
+    "record:record-cd556d0c7edc": {
+      "id": "record:record-cd556d0c7edc",
+      "slug": "record",
+      "title": "Record Campos Dos Goytacazes",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351573.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8"
+      ],
+      "number": 11,
+      "state": "RJ",
+      "city": "Campos dos Goytacazes",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542140+00:00",
+      "first_seen": "2026-12-06T13:51:22.573915+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977010+00:00"
+    },
+    "record:record-4b9d04e8ff1f": {
+      "id": "record:record-4b9d04e8ff1f",
+      "slug": "record",
+      "title": "Record Curitiba",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351575.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351576.m3u8"
+      ],
+      "number": 11,
+      "state": "PR",
+      "city": "Curitiba",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542154+00:00",
+      "first_seen": "2026-12-06T13:51:22.573930+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351575.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977024+00:00"
+    },
+    "record:record-176d7315df35": {
+      "id": "record:record-176d7315df35",
+      "slug": "record",
+      "title": "Record Florianópolis",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351578.m3u8"
+      ],
+      "number": 11,
+      "state": "SC",
+      "city": "Florianópolis",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542169+00:00",
+      "first_seen": "2026-12-06T13:51:22.573944+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977036+00:00"
+    },
+    "record:record-765cb68ef4db": {
+      "id": "record:record-765cb68ef4db",
+      "slug": "record",
+      "title": "Record Fortaleza",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351579.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351580.m3u8"
+      ],
+      "number": 11,
+      "state": "CE",
+      "city": "Fortaleza",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542183+00:00",
+      "first_seen": "2026-12-06T13:51:22.573960+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351579.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977048+00:00"
+    },
+    "record:record-84bd73e064c6": {
+      "id": "record:record-84bd73e064c6",
+      "slug": "record",
+      "title": "Record Goias",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162766.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162767.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147656.m3u8"
+      ],
+      "number": 11,
+      "state": "GO",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542227+00:00",
+      "first_seen": "2026-12-06T13:51:22.573977+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977060+00:00"
+    },
+    "record:record-3e7d7d16dff4": {
+      "id": "record:record-3e7d7d16dff4",
+      "slug": "record",
+      "title": "Record Guaíba",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351581.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351582.m3u8"
+      ],
+      "number": 11,
+      "state": "RS",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542244+00:00",
+      "first_seen": "2026-12-06T13:51:22.573992+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351581.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977071+00:00"
+    },
+    "record:record-0546a0a08ff3": {
+      "id": "record:record-0546a0a08ff3",
+      "slug": "record",
+      "title": "Record Interior SP",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162669.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542259+00:00",
+      "first_seen": "2026-12-06T13:51:22.574005+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977082+00:00"
+    },
+    "record:record-4f11757d07b5": {
+      "id": "record:record-4f11757d07b5",
+      "slug": "record",
+      "title": "Record Litoral Vale do Parnaíba",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162667.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162668.m3u8"
+      ],
+      "number": 11,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542273+00:00",
+      "first_seen": "2026-12-06T13:51:22.574019+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162667.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977093+00:00"
+    },
+    "record:record-20441d1d13b5": {
+      "id": "record:record-20441d1d13b5",
+      "slug": "record",
+      "title": "Record Manaus",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147668.m3u8"
+      ],
+      "number": 11,
+      "state": "AM",
+      "city": "Manaus",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542288+00:00",
+      "first_seen": "2026-12-06T13:51:22.574033+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977104+00:00"
+    },
+    "record:record-b06c02fb737d": {
+      "id": "record:record-b06c02fb737d",
+      "slug": "record",
+      "title": "Record Minas",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169517.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/152650.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147660.m3u8"
+      ],
+      "number": 11,
+      "state": "MG",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542304+00:00",
+      "first_seen": "2026-12-06T13:51:22.574047+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977117+00:00"
+    },
+    "record:record-32d17a8d7d4b": {
+      "id": "record:record-32d17a8d7d4b",
+      "slug": "record",
+      "title": "Record Paranaíba de Uberlândia",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162762.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/247611.m3u8"
+      ],
+      "number": 11,
+      "state": "MG",
+      "city": "Uberlândia",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542320+00:00",
+      "first_seen": "2026-12-06T13:51:22.574062+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162762.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977128+00:00"
+    },
+    "record:record-19026f2ca1f3": {
+      "id": "record:record-19026f2ca1f3",
+      "slug": "record",
+      "title": "Record Recife",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351583.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351584.m3u8"
+      ],
+      "number": 11,
+      "state": "PE",
+      "city": "Recife",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542334+00:00",
+      "first_seen": "2026-12-06T13:51:22.574076+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351584.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977139+00:00"
+    },
+    "record:record-b42e15b0a52e": {
+      "id": "record:record-b42e15b0a52e",
+      "slug": "record",
+      "title": "Record Ribeirão Preto",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351586.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "Ribeirão Preto",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542349+00:00",
+      "first_seen": "2026-12-06T13:51:22.574090+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977151+00:00"
+    },
+    "record:record-ec1a05938650": {
+      "id": "record:record-ec1a05938650",
+      "slug": "record",
+      "title": "Record RIC",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83796.m3u8"
+      ],
+      "number": 11,
+      "state": "PR",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542363+00:00",
+      "first_seen": "2026-12-06T13:51:22.574104+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83796.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977161+00:00"
+    },
+    "record:record-96321cae7624": {
+      "id": "record:record-96321cae7624",
+      "slug": "record",
+      "title": "Record Rio Preto",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83678.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542378+00:00",
+      "first_seen": "2026-12-06T13:51:22.574118+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977173+00:00"
+    },
+    "record:record-2c5735716e9f": {
+      "id": "record:record-2c5735716e9f",
+      "slug": "record",
+      "title": "Record RJ",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162969.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/163031.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147664.m3u8"
+      ],
+      "number": 11,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542394+00:00",
+      "first_seen": "2026-12-06T13:51:22.574133+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977185+00:00"
+    },
+    "record:record-e44210e91fb0": {
+      "id": "record:record-e44210e91fb0",
+      "slug": "record",
+      "title": "Record RS",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147665.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165435.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162770.m3u8"
+      ],
+      "number": 11,
+      "state": "RS",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542410+00:00",
+      "first_seen": "2026-12-06T13:51:22.574155+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/165435.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977198+00:00"
+    },
+    "record:record-68f4282d6185": {
+      "id": "record:record-68f4282d6185",
+      "slug": "record",
+      "title": "Record Santos e Vale",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351587.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351588.m3u8"
+      ],
+      "number": 11,
+      "state": "SP",
+      "city": "Santos",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542425+00:00",
+      "first_seen": "2026-12-06T13:51:22.574170+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351588.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977210+00:00"
+    },
+    "record:record-d80909a032a0": {
+      "id": "record:record-d80909a032a0",
+      "slug": "record",
+      "title": "Record SIC TV Rondônia",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83696.m3u8"
+      ],
+      "number": 11,
+      "state": "RO",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542440+00:00",
+      "first_seen": "2026-12-06T13:51:22.574184+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977221+00:00"
+    },
+    "record:record-76ca2f3e54c3": {
+      "id": "record:record-76ca2f3e54c3",
+      "slug": "record",
+      "title": "Record TV Atalaia",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83780.m3u8"
+      ],
+      "number": 11,
+      "state": "SE",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542454+00:00",
+      "first_seen": "2026-12-06T13:51:22.574225+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83780.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977232+00:00"
+    },
+    "record:record-07a3a804b78e": {
+      "id": "record:record-07a3a804b78e",
+      "slug": "record",
+      "title": "Record TV Cidade Ceará",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/288606.m3u8"
+      ],
+      "number": 11,
+      "state": "CE",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542468+00:00",
+      "first_seen": "2026-12-06T13:51:22.574247+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/288606.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977243+00:00"
+    },
+    "record:record-b6591c340648": {
+      "id": "record:record-b6591c340648",
+      "slug": "record",
+      "title": "Record TV MT",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83496.m3u8"
+      ],
+      "number": 11,
+      "state": "MT",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542481+00:00",
+      "first_seen": "2026-12-06T13:51:22.574266+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83496.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977254+00:00"
+    },
+    "record:record-bde3dc4cf796": {
+      "id": "record:record-bde3dc4cf796",
+      "slug": "record",
+      "title": "Record TV Vila Real",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83520.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83804.m3u8"
+      ],
+      "number": 11,
+      "state": "MT",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542496+00:00",
+      "first_seen": "2026-12-06T13:51:22.574280+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83520.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977265+00:00"
+    },
+    "record:record-7b797c75ddf1": {
+      "id": "record:record-7b797c75ddf1",
+      "slug": "record",
+      "title": "Record Vitória",
+      "channel_title": "Record",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/351590.m3u8"
+      ],
+      "number": 11,
+      "state": "ES",
+      "city": "Vitória",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542511+00:00",
+      "first_seen": "2026-12-06T13:51:22.574295+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977276+00:00"
+    },
+    "record-news:principal": {
+      "id": "record-news:principal",
+      "slug": "record-news",
+      "title": "Record News",
+      "channel_title": "Record News",
+      "kind": "channel",
+      "categories": [
+        "Notícias",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/c742afb9946b440e5640a8f76d4fa826.webp",
+      "urls": [
+        "https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8"
+      ],
+      "number": 200,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542525+00:00",
+      "first_seen": "2026-12-06T13:51:22.574309+00:00",
+      "missing_runs": 0,
+      "url": "https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977287+00:00"
+    },
+    "redegazeta:principal": {
+      "id": "redegazeta:principal",
+      "slug": "redegazeta",
+      "title": "Rede Gazeta",
+      "channel_title": "Rede Gazeta",
+      "kind": "channel",
+      "categories": [
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/158de0ec0643f23f17a9871574bbedd5.webp",
+      "urls": [
+        "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8"
+      ],
+      "number": 10,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542544+00:00",
+      "first_seen": "2026-12-06T13:51:22.574322+00:00",
+      "missing_runs": 0,
+      "url": "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977298+00:00"
+    },
+    "redetv:principal": {
+      "id": "redetv:principal",
+      "slug": "redetv",
+      "title": "RedeTV!",
+      "channel_title": "RedeTV!",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/00b7004060dbc66d522181596ee584d9.webp",
+      "urls": [
+        "https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8"
+      ],
+      "number": 12,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542558+00:00",
+      "first_seen": "2026-12-06T13:51:22.574336+00:00",
+      "missing_runs": 0,
+      "url": "https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977309+00:00"
+    },
+    "sbt:sbt-94287a8b7b2d": {
+      "id": "sbt:sbt-94287a8b7b2d",
+      "slug": "sbt",
+      "title": "SBT SP",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/140653.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/151040.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169523.m3u8"
+      ],
+      "number": 9,
+      "state": "SP",
+      "city": "São Paulo",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542574+00:00",
+      "first_seen": "2026-12-06T13:51:22.574350+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977322+00:00"
+    },
+    "sbt:sbt-64087abe6d4b": {
+      "id": "sbt:sbt-64087abe6d4b",
+      "slug": "sbt",
+      "title": "SBT",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169533.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147677.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147676.m3u8"
+      ],
+      "number": 9,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542590+00:00",
+      "first_seen": "2026-12-06T13:51:22.574365+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/169533.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977334+00:00"
+    },
+    "sbt:sbt-cce5b66a9777": {
+      "id": "sbt:sbt-cce5b66a9777",
+      "slug": "sbt",
+      "title": "SBT Amazonas",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289012.m3u8"
+      ],
+      "number": 9,
+      "state": "AM",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542604+00:00",
+      "first_seen": "2026-12-06T13:51:22.574379+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289012.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977345+00:00"
+    },
+    "sbt:sbt-b6060cd5548a": {
+      "id": "sbt:sbt-b6060cd5548a",
+      "slug": "sbt",
+      "title": "SBT Brasília",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165431.m3u8"
+      ],
+      "number": 9,
+      "state": "DF",
+      "city": "Brasília",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542619+00:00",
+      "first_seen": "2026-12-06T13:51:22.574393+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977356+00:00"
+    },
+    "sbt:sbt-df63df9e7458": {
+      "id": "sbt:sbt-df63df9e7458",
+      "slug": "sbt",
+      "title": "SBT Interior",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/169525.m3u8"
+      ],
+      "number": 9,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542632+00:00",
+      "first_seen": "2026-12-06T13:51:22.574407+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/169525.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977367+00:00"
+    },
+    "sbt:sbt-0b4118d6fa57": {
+      "id": "sbt:sbt-0b4118d6fa57",
+      "slug": "sbt",
+      "title": "SBT Para",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289001.m3u8"
+      ],
+      "number": 9,
+      "state": "PA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542646+00:00",
+      "first_seen": "2026-12-06T13:51:22.574420+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289001.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977378+00:00"
+    },
+    "sbt:sbt-ab71266d93a3": {
+      "id": "sbt:sbt-ab71266d93a3",
+      "slug": "sbt",
+      "title": "SBT Piaui",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289011.m3u8"
+      ],
+      "number": 9,
+      "state": "PI",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542659+00:00",
+      "first_seen": "2026-12-06T13:51:22.574433+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289011.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977389+00:00"
+    },
+    "sbt:sbt-59d4f3b50ff8": {
+      "id": "sbt:sbt-59d4f3b50ff8",
+      "slug": "sbt",
+      "title": "SBT Rede Massa",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8"
+      ],
+      "number": 9,
+      "state": "PR",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542672+00:00",
+      "first_seen": "2026-12-06T13:51:22.574447+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977399+00:00"
+    },
+    "sbt:sbt-8de8c4b8c081": {
+      "id": "sbt:sbt-8de8c4b8c081",
+      "slug": "sbt",
+      "title": "SBT Riberão Preto",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8"
+      ],
+      "number": 9,
+      "state": "SP",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542686+00:00",
+      "first_seen": "2026-12-06T13:51:22.574461+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977410+00:00"
+    },
+    "sbt:sbt-6fce0f5f421d": {
+      "id": "sbt:sbt-6fce0f5f421d",
+      "slug": "sbt",
+      "title": "SBT RJ",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83517.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165438.m3u8"
+      ],
+      "number": 9,
+      "state": "RJ",
+      "city": "Rio de Janeiro",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542701+00:00",
+      "first_seen": "2026-12-06T13:51:22.574476+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977423+00:00"
+    },
+    "sbt:sbt-14b0acf62370": {
+      "id": "sbt:sbt-14b0acf62370",
+      "slug": "sbt",
+      "title": "SBT RN",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289002.m3u8"
+      ],
+      "number": 9,
+      "state": "RN",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542715+00:00",
+      "first_seen": "2026-12-06T13:51:22.574490+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289002.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977434+00:00"
+    },
+    "sbt:sbt-7f6abf1aa960": {
+      "id": "sbt:sbt-7f6abf1aa960",
+      "slug": "sbt",
+      "title": "SBT RS",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162798.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/162797.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/163268.m3u8"
+      ],
+      "number": 9,
+      "state": "RS",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542729+00:00",
+      "first_seen": "2026-12-06T13:51:22.574504+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162798.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977446+00:00"
+    },
+    "sbt:sbt-2afe632a77b9": {
+      "id": "sbt:sbt-2afe632a77b9",
+      "slug": "sbt",
+      "title": "SBT São Luis Maranhão",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8"
+      ],
+      "number": 9,
+      "state": "MA",
+      "city": "São Luís",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542743+00:00",
+      "first_seen": "2026-12-06T13:51:22.574518+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977456+00:00"
+    },
+    "sbt:sbt-1a168d5d6783": {
+      "id": "sbt:sbt-1a168d5d6783",
+      "slug": "sbt",
+      "title": "SBT SCC",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289003.m3u8"
+      ],
+      "number": 9,
+      "state": "SC",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542757+00:00",
+      "first_seen": "2026-12-06T13:51:22.574531+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289003.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977467+00:00"
+    },
+    "sbt:sbt-1e847297911b": {
+      "id": "sbt:sbt-1e847297911b",
+      "slug": "sbt",
+      "title": "SBT Serra Dourada",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289006.m3u8"
+      ],
+      "number": 9,
+      "state": "GO",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542770+00:00",
+      "first_seen": "2026-12-06T13:51:22.574545+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289006.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977478+00:00"
+    },
+    "sbt:sbt-c5eef2bbc11d": {
+      "id": "sbt:sbt-c5eef2bbc11d",
+      "slug": "sbt",
+      "title": "SBT TV Alterosa MG",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/142101.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/83495.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/283909.m3u8"
+      ],
+      "number": 9,
+      "state": "MG",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542785+00:00",
+      "first_seen": "2026-12-06T13:51:22.574559+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/142101.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977489+00:00"
+    },
+    "sbt:sbt-1f48ac9851c6": {
+      "id": "sbt:sbt-1f48ac9851c6",
+      "slug": "sbt",
+      "title": "SBT TV Aratu Bahia",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289008.m3u8"
+      ],
+      "number": 9,
+      "state": "BA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542799+00:00",
+      "first_seen": "2026-12-06T13:51:22.574573+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289008.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977500+00:00"
+    },
+    "sbt:sbt-cb9252361795": {
+      "id": "sbt:sbt-cb9252361795",
+      "slug": "sbt",
+      "title": "SBT TV Difusora Caxias",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8"
+      ],
+      "number": 9,
+      "state": "MA",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542812+00:00",
+      "first_seen": "2026-12-06T13:51:22.574586+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977511+00:00"
+    },
+    "sbt:sbt-fed4ecddf2ec": {
+      "id": "sbt:sbt-fed4ecddf2ec",
+      "slug": "sbt",
+      "title": "SBT TV Jangadeiro Ceará",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289005.m3u8"
+      ],
+      "number": 9,
+      "state": "CE",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542826+00:00",
+      "first_seen": "2026-12-06T13:51:22.574600+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289005.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977522+00:00"
+    },
+    "sbt:sbt-29158773ced6": {
+      "id": "sbt:sbt-29158773ced6",
+      "slug": "sbt",
+      "title": "SBT TV Jornal Recife",
+      "channel_title": "SBT",
+      "kind": "channel",
+      "categories": [
+        "TV aberta",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/289010.m3u8"
+      ],
+      "number": 9,
+      "state": "PE",
+      "city": "Recife",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542840+00:00",
+      "first_seen": "2026-12-06T13:51:22.574614+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/289010.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977533+00:00"
+    },
+    "tv-brasil:principal": {
+      "id": "tv-brasil:principal",
+      "slug": "tv-brasil",
+      "title": "TV brasil",
+      "channel_title": "TV brasil",
+      "kind": "channel",
+      "categories": [
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp",
+      "urls": [
+        "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+      ],
+      "number": 7,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T14:09:36.977544+00:00",
+      "first_seen": "2026-12-06T13:51:22.574627+00:00",
+      "missing_runs": 0,
+      "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+      "status": "tocando",
+      "checked_at": "2026-12-06T14:09:36.977546+00:00"
+    },
+    "tv-camara:tv-camara-8b200638d847": {
+      "id": "tv-camara:tv-camara-8b200638d847",
+      "slug": "tv-camara",
+      "title": "TV Câmara",
+      "channel_title": "TV Câmara",
+      "kind": "channel",
+      "categories": [
+        "Públicos",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/421e43b833609899033a0b898811838f.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147727.m3u8"
+      ],
+      "number": 4,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": null,
+      "first_seen": "2026-12-06T13:51:22.574641+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147727.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977557+00:00"
+    },
+    "tv-carioca:principal": {
+      "id": "tv-carioca:principal",
+      "slug": "tv-carioca",
+      "title": "TV Carioca",
+      "channel_title": "TV Carioca",
+      "kind": "channel",
+      "categories": [
+        "Regional",
+        "Variedades",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp",
+      "urls": [
+        "https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8"
+      ],
+      "number": 65,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T14:09:36.977569+00:00",
+      "first_seen": "2026-12-06T13:51:22.574661+00:00",
+      "missing_runs": 0,
+      "url": "https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8",
+      "status": "tocando",
+      "checked_at": "2026-12-06T14:09:36.977571+00:00"
+    },
+    "tv-cultura:principal": {
+      "id": "tv-cultura:principal",
+      "slug": "tv-cultura",
+      "title": "TV Cultura",
+      "channel_title": "TV Cultura",
+      "kind": "channel",
+      "categories": [
+        "Infantil",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/77e88b2abe721e82dec60fe48689dc50.webp",
+      "urls": [
+        "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+      ],
+      "number": 2,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T14:09:36.977582+00:00",
+      "first_seen": "2026-12-06T13:51:22.574676+00:00",
+      "missing_runs": 0,
+      "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+      "status": "tocando",
+      "checked_at": "2026-12-06T14:09:36.977584+00:00"
+    },
+    "tv-escola:tv-escola-a50f62d2a3b9": {
+      "id": "tv-escola:tv-escola-a50f62d2a3b9",
+      "slug": "tv-escola",
+      "title": "TV Escola",
+      "channel_title": "TV Escola",
+      "kind": "channel",
+      "categories": [
+        "Educação",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/278c768e0d9796b73616396c24c2947d.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/165443.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147732.m3u8"
+      ],
+      "number": 80,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": null,
+      "first_seen": "2026-12-06T13:51:22.574691+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/165443.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977595+00:00"
+    },
+    "tv-justica:tv-justica-e79ba7d9c9b9": {
+      "id": "tv-justica:tv-justica-e79ba7d9c9b9",
+      "slug": "tv-justica",
+      "title": "TV Justiça",
+      "channel_title": "TV Justiça",
+      "kind": "channel",
+      "categories": [
+        "Públicos",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/ebfdbb25a4406526619e48b2c2bed19b.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8"
+      ],
+      "number": 5,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542945+00:00",
+      "first_seen": "2026-12-06T13:51:22.574706+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977607+00:00"
+    },
+    "tv-senado:tv-senado-63f1da630607": {
+      "id": "tv-senado:tv-senado-63f1da630607",
+      "slug": "tv-senado",
+      "title": "TV Senado",
+      "channel_title": "TV Senado",
+      "kind": "channel",
+      "categories": [
+        "Públicos",
+        "Canais abertos"
+      ],
+      "logo": "https://moobitv.com.br/uploads/c15e7010ec3ebedc1c715a4c391305ac.webp",
+      "urls": [
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/195183.m3u8",
+        "http://offthesun.net:80/live/Q95xJg/7gkKXe/147738.m3u8"
+      ],
+      "number": 3,
+      "state": "",
+      "city": "",
+      "failures": 0,
+      "last_ok": "2026-12-06T13:56:39.542962+00:00",
+      "first_seen": "2026-12-06T13:51:22.574720+00:00",
+      "missing_runs": 0,
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8",
+      "status": "inconclusivo",
+      "checked_at": "2026-12-06T14:09:36.977619+00:00"
+    }
+  },
+  "updated_at": "2026-12-06T14:09:36.977640+00:00",
+  "last_collection_complete": true,
+  "removed_entries": {}
+}

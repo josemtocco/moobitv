@@ -1,0 +1,1174 @@
+#EXTM3U
+#EXTSIZE: medium
+#EXTINF:-1 tvg-id="agro-mais:agro-mais-9e96d3e859d1" tvg-name="Agro+" tvg-logo="https://moobitv.com.br/uploads/47b5187e1e74bf57024a405d2517304a.webp" group-title="Agronegócio" content-type="stream",Agro+
+#EXTSIZE: medium
+#EXTGRP:Agronegócio
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162557.m3u8
+#EXTINF:-1 tvg-id="canal-do-boi:canal-do-boi-d6493a46343e" tvg-name="Canal do Boi" tvg-logo="https://moobitv.com.br/uploads/04980002ac2384ce40889ccfb13b530a.webp" group-title="Agronegócio" content-type="stream",Canal do Boi
+#EXTSIZE: medium
+#EXTGRP:Agronegócio
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162811.m3u8
+#EXTINF:-1 tvg-id="canal-rural:canal-rural-5e640abefbaa" tvg-name="Canal Rural" tvg-logo="https://moobitv.com.br/uploads/f37b847dc3b09cc1758ee419c37bf11e.webp" group-title="Agronegócio" content-type="stream",Canal Rural
+#EXTSIZE: medium
+#EXTGRP:Agronegócio
+http://offthesun.net:80/live/Q95xJg/7gkKXe/142027.m3u8
+#EXTINF:-1 tvg-id="agro-mais:agro-mais-9e96d3e859d1" tvg-name="Agro+" tvg-logo="https://moobitv.com.br/uploads/47b5187e1e74bf57024a405d2517304a.webp" group-title="Canais abertos" content-type="stream",Agro+
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162557.m3u8
+#EXTINF:-1 tvg-id="awtv:principal" tvg-name="AWTV" tvg-logo="https://moobitv.com.br/uploads/91110179e89709245e975c7adb92646a.webp" group-title="Canais abertos" content-type="stream",AWTV
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="band:principal" tvg-name="Band" tvg-logo="https://moobitv.com.br/uploads/b4a0912b290932f2389443c17b5b86dd.webp" group-title="Canais abertos" content-type="stream",Band
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8
+#EXTINF:-1 tvg-id="canal-do-boi:canal-do-boi-d6493a46343e" tvg-name="Canal do Boi" tvg-logo="https://moobitv.com.br/uploads/04980002ac2384ce40889ccfb13b530a.webp" group-title="Canais abertos" content-type="stream",Canal do Boi
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162811.m3u8
+#EXTINF:-1 tvg-id="canal-gov:oficial" tvg-name="Canal Gov" tvg-logo="https://moobitv.com.br/uploads/53ca15d60f9d46bb0d2baf594f54c323.webp" group-title="Canais abertos" content-type="stream",Canal Gov
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="canal-rural:canal-rural-5e640abefbaa" tvg-name="Canal Rural" tvg-logo="https://moobitv.com.br/uploads/f37b847dc3b09cc1758ee419c37bf11e.webp" group-title="Canais abertos" content-type="stream",Canal Rural
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/142027.m3u8
+#EXTINF:-1 tvg-id="cbtv-play:principal" tvg-name="CBTV Play" tvg-logo="https://moobitv.com.br/uploads/f788c5e79fc25b9c4f39620035fb839a.webp" group-title="Canais abertos" content-type="stream",CBTV Play
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
+#EXTINF:-1 tvg-id="cnn-brasil:principal" tvg-name="CNN Brasil" tvg-logo="https://moobitv.com.br/uploads/208013f625aee99fc5825db5329989af.webp" group-title="Canais abertos" content-type="stream",CNN Brasil
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8
+#EXTINF:-1 tvg-id="futura:futura-6d7ee145069f" tvg-name="Futura" tvg-logo="https://moobitv.com.br/uploads/d0f706926763aaa63f75aafddbefadcf.webp" group-title="Canais abertos" content-type="stream",Futura
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162795.m3u8
+#EXTINF:-1 tvg-id="globo:globo-39c5ef52ba94" tvg-name="Globo Araxá MG" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Araxá MG
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162709.m3u8
+#EXTINF:-1 tvg-id="globo:globo-40f99dd3d4eb" tvg-name="Globo Bahia Salvador" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Bahia Salvador
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8
+#EXTINF:-1 tvg-id="globo:globo-498cdc55f6a4" tvg-name="Globo Brasilia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Brasilia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2b6ae43a9e8e" tvg-name="Globo EPTV Campinas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo EPTV Campinas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8
+#EXTINF:-1 tvg-id="globo:globo-99e2a10685a8" tvg-name="Globo EPTV Central Sao Carlos" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo EPTV Central Sao Carlos
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162804.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f2826ff6db3f" tvg-name="Globo EPTV Ribeirao Preto" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo EPTV Ribeirao Preto
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83514.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f147de96bc96" tvg-name="Globo EPTV Sul de Minas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo EPTV Sul de Minas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83516.m3u8
+#EXTINF:-1 tvg-id="globo:globo-481125de4353" tvg-name="Globo Integração Divinópolis" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Integração Divinópolis
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8
+#EXTINF:-1 tvg-id="globo:globo-cc0d364f70d0" tvg-name="Globo Inter TV Alto Litoral" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Inter TV Alto Litoral
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162707.m3u8
+#EXTINF:-1 tvg-id="globo:globo-0e9a018fccc1" tvg-name="Globo Inter TV Cabugi Natal" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Inter TV Cabugi Natal
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162785.m3u8
+#EXTINF:-1 tvg-id="globo:globo-37f6c8437a21" tvg-name="Globo Inter TV dos Vales" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Inter TV dos Vales
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8
+#EXTINF:-1 tvg-id="globo:globo-eda93ea9f755" tvg-name="Globo Inter TV Serra Mar" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Inter TV Serra Mar
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/150157.m3u8
+#EXTINF:-1 tvg-id="globo:globo-3c1a136c3eb5" tvg-name="Globo MG Inter TV Grande Minas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo MG Inter TV Grande Minas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165440.m3u8
+#EXTINF:-1 tvg-id="globo:globo-a9bb3ea7e82c" tvg-name="Globo Minas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Minas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8
+#EXTINF:-1 tvg-id="globo:globo-3818b485c675" tvg-name="Globo Nordeste Recife" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Nordeste Recife
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8
+#EXTINF:-1 tvg-id="globo:globo-fe78b1e1a316" tvg-name="Globo NSC TV Blumenau" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo NSC TV Blumenau
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8
+#EXTINF:-1 tvg-id="globo:globo-c4a6e16eb2d6" tvg-name="Globo NSC TV Centro Oeste" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo NSC TV Centro Oeste
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8
+#EXTINF:-1 tvg-id="globo:globo-71d0368b87bd" tvg-name="Globo NSC TV Chapeco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo NSC TV Chapeco
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147411.m3u8
+#EXTINF:-1 tvg-id="globo:globo-0fe5e9285011" tvg-name="Globo NSC TV Criciúma" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo NSC TV Criciúma
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162771.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d0456e1f75fb" tvg-name="Globo NSC TV Florianópolis" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo NSC TV Florianópolis
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83500.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1697b41d21a1" tvg-name="Globo NSC TV Joinville" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo NSC TV Joinville
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162718.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f525ca90231c" tvg-name="Globo PB TV Paraíba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo PB TV Paraíba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8
+#EXTINF:-1 tvg-id="globo:globo-e103377ce58e" tvg-name="Globo PE Asa Branca" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo PE Asa Branca
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/151324.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2315d975f4b0" tvg-name="Globo RBS TV Caxias do Sul" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RBS TV Caxias do Sul
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83438.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8b2cc2a23fcd" tvg-name="Globo RBS TV Cruz Alta" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RBS TV Cruz Alta
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165433.m3u8
+#EXTINF:-1 tvg-id="globo:globo-b16ba8a31e4a" tvg-name="Globo RBS TV Passo Fundo" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RBS TV Passo Fundo
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162803.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8ad5a98f7737" tvg-name="Globo RBS TV Pelotas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RBS TV Pelotas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/86691.m3u8
+#EXTINF:-1 tvg-id="globo:globo-88ad91defac4" tvg-name="Globo RBS TV Porto Alegre" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RBS TV Porto Alegre
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8
+#EXTINF:-1 tvg-id="globo:globo-b06e2d24f584" tvg-name="Globo RBS TV Santa Maria" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RBS TV Santa Maria
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147416.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6a2e5e28f5c3" tvg-name="Globo Rede Amazonica Porto Velho" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Rede Amazonica Porto Velho
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/163693.m3u8
+#EXTINF:-1 tvg-id="globo:globo-cf8ff4490778" tvg-name="Globo Rede Amazônica Manaus" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Rede Amazônica Manaus
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8
+#EXTINF:-1 tvg-id="globo:globo-16b1485c2c3f" tvg-name="Globo Rede Amazônica Rio Branco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Rede Amazônica Rio Branco
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/163694.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1fa3b4ad2bf3" tvg-name="Globo Rede Amazônica Rondônia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Rede Amazônica Rondônia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165434.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6c727b59aa56" tvg-name="Globo Rede Boa Vista" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Rede Boa Vista
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162683.m3u8
+#EXTINF:-1 tvg-id="globo:globo-440ac0819617" tvg-name="Globo Rede Macapá" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Rede Macapá
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162685.m3u8
+#EXTINF:-1 tvg-id="globo:globo-060f1aba36a0" tvg-name="Globo RJ" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RJ
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8
+#EXTINF:-1 tvg-id="globo:globo-a6b0aed88cb5" tvg-name="Globo RPC Cascavel" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC Cascavel
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8
+#EXTINF:-1 tvg-id="globo:globo-9609d4497295" tvg-name="Globo RPC Curitiba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC Curitiba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83493.m3u8
+#EXTINF:-1 tvg-id="globo:globo-a36f2470e69f" tvg-name="Globo RPC Foz do Iguaçu" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC Foz do Iguaçu
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/86705.m3u8
+#EXTINF:-1 tvg-id="globo:globo-7602ca442f45" tvg-name="Globo RPC Londrina" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC Londrina
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8ff8065849a8" tvg-name="Globo RPC Maringa" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC Maringa
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162703.m3u8
+#EXTINF:-1 tvg-id="globo:globo-db54a5eaccb0" tvg-name="Globo RPC Ponta Grossa" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC Ponta Grossa
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162699.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d1d339a2f1f9" tvg-name="Globo RPC TV Paranavai" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo RPC TV Paranavai
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162721.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d9fb31f62af6" tvg-name="Globo SP" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo SP
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8
+#EXTINF:-1 tvg-id="globo:globo-372f4b856dec" tvg-name="Globo TV Anhanguera Goiás" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Anhanguera Goiás
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6534887a518e" tvg-name="Globo TV Anhanguera Palmas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Anhanguera Palmas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/339235.m3u8
+#EXTINF:-1 tvg-id="globo:globo-bfb7a66cba16" tvg-name="Globo TV Asa Branca Caruaru" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Asa Branca Caruaru
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147421.m3u8
+#EXTINF:-1 tvg-id="globo:globo-83946cb6c5c3" tvg-name="Globo TV Cabo Branco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Cabo Branco
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6de9bcc4866d" tvg-name="Globo TV Centro America Cuiabá" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Centro America Cuiabá
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162752.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d72e93c471f8" tvg-name="Globo TV Clube Teresina" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Clube Teresina
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162749.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6520b97b9963" tvg-name="Globo TV Diario Mogi das Cruzes" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Diario Mogi das Cruzes
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8
+#EXTINF:-1 tvg-id="globo:globo-396465cce09a" tvg-name="Globo TV Fronteira Presidente Prudente" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Fronteira Presidente Prudente
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162673.m3u8
+#EXTINF:-1 tvg-id="globo:globo-cf2208915b7b" tvg-name="Globo TV Gazeta Alagoas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Gazeta Alagoas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162692.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1df41d1f871b" tvg-name="Globo TV Gazeta ES Sul" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Gazeta ES Sul
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162688.m3u8
+#EXTINF:-1 tvg-id="globo:globo-bebb9d4a7d8a" tvg-name="Globo TV Gazeta ES Vitoria" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Gazeta ES Vitoria
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162686.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f3fe0f582fcf" tvg-name="Globo TV Integracao Juiz de Fora" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Integracao Juiz de Fora
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162682.m3u8
+#EXTINF:-1 tvg-id="globo:globo-0b6dc86b423a" tvg-name="Globo TV Integracao Uberaba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Integracao Uberaba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83401.m3u8
+#EXTINF:-1 tvg-id="globo:globo-c02c4d16157e" tvg-name="Globo TV Integracao Uberlandia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Integracao Uberlandia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162694.m3u8
+#EXTINF:-1 tvg-id="globo:globo-28664f58c0f4" tvg-name="Globo TV Liberal Belém" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Liberal Belém
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83506.m3u8
+#EXTINF:-1 tvg-id="globo:globo-19ad7dac9bbf" tvg-name="Globo TV Mirante Cocais" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Mirante Cocais
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162783.m3u8
+#EXTINF:-1 tvg-id="globo:globo-4928c31b1aad" tvg-name="Globo TV Mirante São Luís" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Mirante São Luís
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83498.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2a04c402ed44" tvg-name="Globo TV Morena MS" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Morena MS
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83479.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2cfeffe96737" tvg-name="Globo TV Rio Sul" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Rio Sul
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83499.m3u8
+#EXTINF:-1 tvg-id="globo:globo-3d4a6ab5399b" tvg-name="Globo TV Santa Cruz" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Santa Cruz
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/284945.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d260fa6f2fed" tvg-name="Globo TV Sergipe Aracaju" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Sergipe Aracaju
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147427.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8288b4ab6686" tvg-name="Globo TV Subae" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Subae
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162779.m3u8
+#EXTINF:-1 tvg-id="globo:globo-7af421c5ba3c" tvg-name="Globo TV Tem Bauru" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Tem Bauru
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162737.m3u8
+#EXTINF:-1 tvg-id="globo:globo-5235d516b77e" tvg-name="Globo TV Tem Itapetininga" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Tem Itapetininga
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8
+#EXTINF:-1 tvg-id="globo:globo-544cf7a87782" tvg-name="Globo TV Tem Sorocaba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Tem Sorocaba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/152579.m3u8
+#EXTINF:-1 tvg-id="globo:globo-63ee1689afb1" tvg-name="Globo TV Tem São José do Rio Preto" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Tem São José do Rio Preto
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162679.m3u8
+#EXTINF:-1 tvg-id="globo:globo-e0ba0503dbe7" tvg-name="Globo TV Tribuna Santos" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Tribuna Santos
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/150150.m3u8
+#EXTINF:-1 tvg-id="globo:globo-965aeccd44eb" tvg-name="Globo TV Vanguarda S.J. dos Campos" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Vanguarda S.J. dos Campos
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/140741.m3u8
+#EXTINF:-1 tvg-id="globo:globo-858cf6691024" tvg-name="Globo TV Vanguarda Taubate" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Vanguarda Taubate
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169521.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f740318f1263" tvg-name="Globo TV Verdes Mares Ceará" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo TV Verdes Mares Ceará
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83507.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1fc22b3527e3" tvg-name="Globo Verdes Mares Cariri" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="Canais abertos" content-type="stream",Globo Verdes Mares Cariri
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162711.m3u8
+#EXTINF:-1 tvg-id="jovem-pan-news:principal" tvg-name="Jovem Pan News" tvg-logo="https://moobitv.com.br/uploads/1b9c5d278ad3c0c1d94752e4e04c19f9.webp" group-title="Canais abertos" content-type="stream",Jovem Pan News
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://offthesun.net/live/Q95xJg/7gkKXe/165441.m3u8
+#EXTINF:-1 tvg-id="record:record-70ce871f8a3d" tvg-name="Record" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147667.m3u8
+#EXTINF:-1 tvg-id="record:record-cfd3e96358f4" tvg-name="Record BA Itapoan" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record BA Itapoan
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/163692.m3u8
+#EXTINF:-1 tvg-id="record:record-53e1556fba61" tvg-name="Record Bauru" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Bauru
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8
+#EXTINF:-1 tvg-id="record:record-84c8c2f081b4" tvg-name="Record Belém" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Belém
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8
+#EXTINF:-1 tvg-id="record:record-a9ab2eeadbab" tvg-name="Record Brasília" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Brasília
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8
+#EXTINF:-1 tvg-id="record:record-af4cd1283831" tvg-name="Record Cabralia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Cabralia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/164593.m3u8
+#EXTINF:-1 tvg-id="record:record-54df90c7cee9" tvg-name="Record Campinas" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Campinas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162764.m3u8
+#EXTINF:-1 tvg-id="record:record-cd556d0c7edc" tvg-name="Record Campos Dos Goytacazes" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Campos Dos Goytacazes
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8
+#EXTINF:-1 tvg-id="record:record-4b9d04e8ff1f" tvg-name="Record Curitiba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Curitiba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351575.m3u8
+#EXTINF:-1 tvg-id="record:record-176d7315df35" tvg-name="Record Florianópolis" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Florianópolis
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8
+#EXTINF:-1 tvg-id="record:record-765cb68ef4db" tvg-name="Record Fortaleza" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Fortaleza
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351579.m3u8
+#EXTINF:-1 tvg-id="record:record-84bd73e064c6" tvg-name="Record Goias" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Goias
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8
+#EXTINF:-1 tvg-id="record:record-3e7d7d16dff4" tvg-name="Record Guaíba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Guaíba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351581.m3u8
+#EXTINF:-1 tvg-id="record:record-0546a0a08ff3" tvg-name="Record Interior SP" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Interior SP
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8
+#EXTINF:-1 tvg-id="record:record-4f11757d07b5" tvg-name="Record Litoral Vale do Parnaíba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Litoral Vale do Parnaíba
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162667.m3u8
+#EXTINF:-1 tvg-id="record:record-20441d1d13b5" tvg-name="Record Manaus" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Manaus
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8
+#EXTINF:-1 tvg-id="record:record-b06c02fb737d" tvg-name="Record Minas" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Minas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8
+#EXTINF:-1 tvg-id="record-news:principal" tvg-name="Record News" tvg-logo="https://moobitv.com.br/uploads/c742afb9946b440e5640a8f76d4fa826.webp" group-title="Canais abertos" content-type="stream",Record News
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8
+#EXTINF:-1 tvg-id="record:record-32d17a8d7d4b" tvg-name="Record Paranaíba de Uberlândia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Paranaíba de Uberlândia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162762.m3u8
+#EXTINF:-1 tvg-id="record:record-19026f2ca1f3" tvg-name="Record Recife" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Recife
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351584.m3u8
+#EXTINF:-1 tvg-id="record:record-b42e15b0a52e" tvg-name="Record Ribeirão Preto" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Ribeirão Preto
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8
+#EXTINF:-1 tvg-id="record:record-ec1a05938650" tvg-name="Record RIC" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record RIC
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83796.m3u8
+#EXTINF:-1 tvg-id="record:record-96321cae7624" tvg-name="Record Rio Preto" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Rio Preto
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8
+#EXTINF:-1 tvg-id="record:record-2c5735716e9f" tvg-name="Record RJ" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record RJ
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8
+#EXTINF:-1 tvg-id="record:record-e44210e91fb0" tvg-name="Record RS" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record RS
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165435.m3u8
+#EXTINF:-1 tvg-id="record:record-68f4282d6185" tvg-name="Record Santos e Vale" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Santos e Vale
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351588.m3u8
+#EXTINF:-1 tvg-id="record:record-d80909a032a0" tvg-name="Record SIC TV Rondônia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record SIC TV Rondônia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8
+#EXTINF:-1 tvg-id="record:record-388499a1d6c1" tvg-name="Record SP" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record SP
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8
+#EXTINF:-1 tvg-id="record:record-76ca2f3e54c3" tvg-name="Record TV Atalaia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record TV Atalaia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83780.m3u8
+#EXTINF:-1 tvg-id="record:record-07a3a804b78e" tvg-name="Record TV Cidade Ceará" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record TV Cidade Ceará
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/288606.m3u8
+#EXTINF:-1 tvg-id="record:record-b6591c340648" tvg-name="Record TV MT" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record TV MT
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83496.m3u8
+#EXTINF:-1 tvg-id="record:record-bde3dc4cf796" tvg-name="Record TV Vila Real" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record TV Vila Real
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83520.m3u8
+#EXTINF:-1 tvg-id="record:record-7b797c75ddf1" tvg-name="Record Vitória" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="Canais abertos" content-type="stream",Record Vitória
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8
+#EXTINF:-1 tvg-id="redegazeta:principal" tvg-name="Rede Gazeta" tvg-logo="https://moobitv.com.br/uploads/158de0ec0643f23f17a9871574bbedd5.webp" group-title="Canais abertos" content-type="stream",Rede Gazeta
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8
+#EXTINF:-1 tvg-id="redetv:principal" tvg-name="RedeTV!" tvg-logo="https://moobitv.com.br/uploads/00b7004060dbc66d522181596ee584d9.webp" group-title="Canais abertos" content-type="stream",RedeTV!
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-64087abe6d4b" tvg-name="SBT" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169533.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-cce5b66a9777" tvg-name="SBT Amazonas" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Amazonas
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289012.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-b6060cd5548a" tvg-name="SBT Brasília" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Brasília
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-df63df9e7458" tvg-name="SBT Interior" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Interior
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169525.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-0b4118d6fa57" tvg-name="SBT Para" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Para
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289001.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-ab71266d93a3" tvg-name="SBT Piaui" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Piaui
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289011.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-59d4f3b50ff8" tvg-name="SBT Rede Massa" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Rede Massa
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-8de8c4b8c081" tvg-name="SBT Riberão Preto" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Riberão Preto
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-6fce0f5f421d" tvg-name="SBT RJ" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT RJ
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-14b0acf62370" tvg-name="SBT RN" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT RN
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289002.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-7f6abf1aa960" tvg-name="SBT RS" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT RS
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162798.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-1a168d5d6783" tvg-name="SBT SCC" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT SCC
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289003.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-1e847297911b" tvg-name="SBT Serra Dourada" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT Serra Dourada
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289006.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-94287a8b7b2d" tvg-name="SBT SP" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT SP
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-2afe632a77b9" tvg-name="SBT São Luis Maranhão" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT São Luis Maranhão
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-c5eef2bbc11d" tvg-name="SBT TV Alterosa MG" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT TV Alterosa MG
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/142101.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-1f48ac9851c6" tvg-name="SBT TV Aratu Bahia" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT TV Aratu Bahia
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289008.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-cb9252361795" tvg-name="SBT TV Difusora Caxias" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT TV Difusora Caxias
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-fed4ecddf2ec" tvg-name="SBT TV Jangadeiro Ceará" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT TV Jangadeiro Ceará
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289005.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-29158773ced6" tvg-name="SBT TV Jornal Recife" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="Canais abertos" content-type="stream",SBT TV Jornal Recife
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289010.m3u8
+#EXTINF:-1 tvg-id="tv-brasil:principal" tvg-name="TV brasil" tvg-logo="https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp" group-title="Canais abertos" content-type="stream",TV brasil
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Canais abertos" content-type="stream",TV Carioca
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-cultura:principal" tvg-name="TV Cultura" tvg-logo="https://moobitv.com.br/uploads/77e88b2abe721e82dec60fe48689dc50.webp" group-title="Canais abertos" content-type="stream",TV Cultura
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="tv-camara:tv-camara-8b200638d847" tvg-name="TV Câmara" tvg-logo="https://moobitv.com.br/uploads/421e43b833609899033a0b898811838f.webp" group-title="Canais abertos" content-type="stream",TV Câmara
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147727.m3u8
+#EXTINF:-1 tvg-id="tv-escola:tv-escola-a50f62d2a3b9" tvg-name="TV Escola" tvg-logo="https://moobitv.com.br/uploads/278c768e0d9796b73616396c24c2947d.webp" group-title="Canais abertos" content-type="stream",TV Escola
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165443.m3u8
+#EXTINF:-1 tvg-id="tv-justica:tv-justica-e79ba7d9c9b9" tvg-name="TV Justiça" tvg-logo="https://moobitv.com.br/uploads/ebfdbb25a4406526619e48b2c2bed19b.webp" group-title="Canais abertos" content-type="stream",TV Justiça
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8
+#EXTINF:-1 tvg-id="tv-senado:tv-senado-63f1da630607" tvg-name="TV Senado" tvg-logo="https://moobitv.com.br/uploads/c15e7010ec3ebedc1c715a4c391305ac.webp" group-title="Canais abertos" content-type="stream",TV Senado
+#EXTSIZE: medium
+#EXTGRP:Canais abertos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8
+#EXTINF:-1 tvg-id="futura:futura-6d7ee145069f" tvg-name="Futura" tvg-logo="https://moobitv.com.br/uploads/d0f706926763aaa63f75aafddbefadcf.webp" group-title="Educação" content-type="stream",Futura
+#EXTSIZE: medium
+#EXTGRP:Educação
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162795.m3u8
+#EXTINF:-1 tvg-id="tv-escola:tv-escola-a50f62d2a3b9" tvg-name="TV Escola" tvg-logo="https://moobitv.com.br/uploads/278c768e0d9796b73616396c24c2947d.webp" group-title="Educação" content-type="stream",TV Escola
+#EXTSIZE: medium
+#EXTGRP:Educação
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165443.m3u8
+#EXTINF:-1 tvg-id="tv-cultura:principal" tvg-name="TV Cultura" tvg-logo="https://moobitv.com.br/uploads/77e88b2abe721e82dec60fe48689dc50.webp" group-title="Infantil" content-type="stream",TV Cultura
+#EXTSIZE: medium
+#EXTGRP:Infantil
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-id="cnn-brasil:principal" tvg-name="CNN Brasil" tvg-logo="https://moobitv.com.br/uploads/208013f625aee99fc5825db5329989af.webp" group-title="Notícias" content-type="stream",CNN Brasil
+#EXTSIZE: medium
+#EXTGRP:Notícias
+https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8
+#EXTINF:-1 tvg-id="jovem-pan-news:principal" tvg-name="Jovem Pan News" tvg-logo="https://moobitv.com.br/uploads/1b9c5d278ad3c0c1d94752e4e04c19f9.webp" group-title="Notícias" content-type="stream",Jovem Pan News
+#EXTSIZE: medium
+#EXTGRP:Notícias
+https://offthesun.net/live/Q95xJg/7gkKXe/165441.m3u8
+#EXTINF:-1 tvg-id="record-news:principal" tvg-name="Record News" tvg-logo="https://moobitv.com.br/uploads/c742afb9946b440e5640a8f76d4fa826.webp" group-title="Notícias" content-type="stream",Record News
+#EXTSIZE: medium
+#EXTGRP:Notícias
+https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8
+#EXTINF:-1 tvg-id="canal-gov:oficial" tvg-name="Canal Gov" tvg-logo="https://moobitv.com.br/uploads/53ca15d60f9d46bb0d2baf594f54c323.webp" group-title="Públicos" content-type="stream",Canal Gov
+#EXTSIZE: medium
+#EXTGRP:Públicos
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="tv-camara:tv-camara-8b200638d847" tvg-name="TV Câmara" tvg-logo="https://moobitv.com.br/uploads/421e43b833609899033a0b898811838f.webp" group-title="Públicos" content-type="stream",TV Câmara
+#EXTSIZE: medium
+#EXTGRP:Públicos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147727.m3u8
+#EXTINF:-1 tvg-id="tv-justica:tv-justica-e79ba7d9c9b9" tvg-name="TV Justiça" tvg-logo="https://moobitv.com.br/uploads/ebfdbb25a4406526619e48b2c2bed19b.webp" group-title="Públicos" content-type="stream",TV Justiça
+#EXTSIZE: medium
+#EXTGRP:Públicos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8
+#EXTINF:-1 tvg-id="tv-senado:tv-senado-63f1da630607" tvg-name="TV Senado" tvg-logo="https://moobitv.com.br/uploads/c15e7010ec3ebedc1c715a4c391305ac.webp" group-title="Públicos" content-type="stream",TV Senado
+#EXTSIZE: medium
+#EXTGRP:Públicos
+http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8
+#EXTINF:-1 tvg-id="cbtv-play:principal" tvg-name="CBTV Play" tvg-logo="https://moobitv.com.br/uploads/f788c5e79fc25b9c4f39620035fb839a.webp" group-title="Regional" content-type="stream",CBTV Play
+#EXTSIZE: medium
+#EXTGRP:Regional
+https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Regional" content-type="stream",TV Carioca
+#EXTSIZE: medium
+#EXTGRP:Regional
+https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
+#EXTINF:-1 tvg-id="band:principal" tvg-name="Band" tvg-logo="https://moobitv.com.br/uploads/b4a0912b290932f2389443c17b5b86dd.webp" group-title="TV aberta" content-type="stream",Band
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8
+#EXTINF:-1 tvg-id="globo:globo-39c5ef52ba94" tvg-name="Globo Araxá MG" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Araxá MG
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162709.m3u8
+#EXTINF:-1 tvg-id="globo:globo-40f99dd3d4eb" tvg-name="Globo Bahia Salvador" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Bahia Salvador
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8
+#EXTINF:-1 tvg-id="globo:globo-498cdc55f6a4" tvg-name="Globo Brasilia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Brasilia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2b6ae43a9e8e" tvg-name="Globo EPTV Campinas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo EPTV Campinas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8
+#EXTINF:-1 tvg-id="globo:globo-99e2a10685a8" tvg-name="Globo EPTV Central Sao Carlos" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo EPTV Central Sao Carlos
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162804.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f2826ff6db3f" tvg-name="Globo EPTV Ribeirao Preto" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo EPTV Ribeirao Preto
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83514.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f147de96bc96" tvg-name="Globo EPTV Sul de Minas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo EPTV Sul de Minas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83516.m3u8
+#EXTINF:-1 tvg-id="globo:globo-481125de4353" tvg-name="Globo Integração Divinópolis" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Integração Divinópolis
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8
+#EXTINF:-1 tvg-id="globo:globo-cc0d364f70d0" tvg-name="Globo Inter TV Alto Litoral" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Inter TV Alto Litoral
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162707.m3u8
+#EXTINF:-1 tvg-id="globo:globo-0e9a018fccc1" tvg-name="Globo Inter TV Cabugi Natal" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Inter TV Cabugi Natal
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162785.m3u8
+#EXTINF:-1 tvg-id="globo:globo-37f6c8437a21" tvg-name="Globo Inter TV dos Vales" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Inter TV dos Vales
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8
+#EXTINF:-1 tvg-id="globo:globo-eda93ea9f755" tvg-name="Globo Inter TV Serra Mar" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Inter TV Serra Mar
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/150157.m3u8
+#EXTINF:-1 tvg-id="globo:globo-3c1a136c3eb5" tvg-name="Globo MG Inter TV Grande Minas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo MG Inter TV Grande Minas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165440.m3u8
+#EXTINF:-1 tvg-id="globo:globo-a9bb3ea7e82c" tvg-name="Globo Minas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Minas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8
+#EXTINF:-1 tvg-id="globo:globo-3818b485c675" tvg-name="Globo Nordeste Recife" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Nordeste Recife
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8
+#EXTINF:-1 tvg-id="globo:globo-fe78b1e1a316" tvg-name="Globo NSC TV Blumenau" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo NSC TV Blumenau
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8
+#EXTINF:-1 tvg-id="globo:globo-c4a6e16eb2d6" tvg-name="Globo NSC TV Centro Oeste" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo NSC TV Centro Oeste
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8
+#EXTINF:-1 tvg-id="globo:globo-71d0368b87bd" tvg-name="Globo NSC TV Chapeco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo NSC TV Chapeco
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147411.m3u8
+#EXTINF:-1 tvg-id="globo:globo-0fe5e9285011" tvg-name="Globo NSC TV Criciúma" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo NSC TV Criciúma
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162771.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d0456e1f75fb" tvg-name="Globo NSC TV Florianópolis" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo NSC TV Florianópolis
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83500.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1697b41d21a1" tvg-name="Globo NSC TV Joinville" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo NSC TV Joinville
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162718.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f525ca90231c" tvg-name="Globo PB TV Paraíba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo PB TV Paraíba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8
+#EXTINF:-1 tvg-id="globo:globo-e103377ce58e" tvg-name="Globo PE Asa Branca" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo PE Asa Branca
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/151324.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2315d975f4b0" tvg-name="Globo RBS TV Caxias do Sul" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RBS TV Caxias do Sul
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83438.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8b2cc2a23fcd" tvg-name="Globo RBS TV Cruz Alta" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RBS TV Cruz Alta
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165433.m3u8
+#EXTINF:-1 tvg-id="globo:globo-b16ba8a31e4a" tvg-name="Globo RBS TV Passo Fundo" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RBS TV Passo Fundo
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162803.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8ad5a98f7737" tvg-name="Globo RBS TV Pelotas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RBS TV Pelotas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/86691.m3u8
+#EXTINF:-1 tvg-id="globo:globo-88ad91defac4" tvg-name="Globo RBS TV Porto Alegre" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RBS TV Porto Alegre
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8
+#EXTINF:-1 tvg-id="globo:globo-b06e2d24f584" tvg-name="Globo RBS TV Santa Maria" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RBS TV Santa Maria
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147416.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6a2e5e28f5c3" tvg-name="Globo Rede Amazonica Porto Velho" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Rede Amazonica Porto Velho
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/163693.m3u8
+#EXTINF:-1 tvg-id="globo:globo-cf8ff4490778" tvg-name="Globo Rede Amazônica Manaus" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Rede Amazônica Manaus
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8
+#EXTINF:-1 tvg-id="globo:globo-16b1485c2c3f" tvg-name="Globo Rede Amazônica Rio Branco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Rede Amazônica Rio Branco
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/163694.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1fa3b4ad2bf3" tvg-name="Globo Rede Amazônica Rondônia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Rede Amazônica Rondônia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165434.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6c727b59aa56" tvg-name="Globo Rede Boa Vista" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Rede Boa Vista
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162683.m3u8
+#EXTINF:-1 tvg-id="globo:globo-440ac0819617" tvg-name="Globo Rede Macapá" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Rede Macapá
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162685.m3u8
+#EXTINF:-1 tvg-id="globo:globo-060f1aba36a0" tvg-name="Globo RJ" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RJ
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8
+#EXTINF:-1 tvg-id="globo:globo-a6b0aed88cb5" tvg-name="Globo RPC Cascavel" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC Cascavel
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8
+#EXTINF:-1 tvg-id="globo:globo-9609d4497295" tvg-name="Globo RPC Curitiba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC Curitiba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83493.m3u8
+#EXTINF:-1 tvg-id="globo:globo-a36f2470e69f" tvg-name="Globo RPC Foz do Iguaçu" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC Foz do Iguaçu
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/86705.m3u8
+#EXTINF:-1 tvg-id="globo:globo-7602ca442f45" tvg-name="Globo RPC Londrina" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC Londrina
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8ff8065849a8" tvg-name="Globo RPC Maringa" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC Maringa
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162703.m3u8
+#EXTINF:-1 tvg-id="globo:globo-db54a5eaccb0" tvg-name="Globo RPC Ponta Grossa" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC Ponta Grossa
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162699.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d1d339a2f1f9" tvg-name="Globo RPC TV Paranavai" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo RPC TV Paranavai
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162721.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d9fb31f62af6" tvg-name="Globo SP" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo SP
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8
+#EXTINF:-1 tvg-id="globo:globo-372f4b856dec" tvg-name="Globo TV Anhanguera Goiás" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Anhanguera Goiás
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6534887a518e" tvg-name="Globo TV Anhanguera Palmas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Anhanguera Palmas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/339235.m3u8
+#EXTINF:-1 tvg-id="globo:globo-bfb7a66cba16" tvg-name="Globo TV Asa Branca Caruaru" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Asa Branca Caruaru
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147421.m3u8
+#EXTINF:-1 tvg-id="globo:globo-83946cb6c5c3" tvg-name="Globo TV Cabo Branco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Cabo Branco
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6de9bcc4866d" tvg-name="Globo TV Centro America Cuiabá" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Centro America Cuiabá
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162752.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d72e93c471f8" tvg-name="Globo TV Clube Teresina" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Clube Teresina
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162749.m3u8
+#EXTINF:-1 tvg-id="globo:globo-6520b97b9963" tvg-name="Globo TV Diario Mogi das Cruzes" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Diario Mogi das Cruzes
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8
+#EXTINF:-1 tvg-id="globo:globo-396465cce09a" tvg-name="Globo TV Fronteira Presidente Prudente" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Fronteira Presidente Prudente
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162673.m3u8
+#EXTINF:-1 tvg-id="globo:globo-cf2208915b7b" tvg-name="Globo TV Gazeta Alagoas" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Gazeta Alagoas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162692.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1df41d1f871b" tvg-name="Globo TV Gazeta ES Sul" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Gazeta ES Sul
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162688.m3u8
+#EXTINF:-1 tvg-id="globo:globo-bebb9d4a7d8a" tvg-name="Globo TV Gazeta ES Vitoria" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Gazeta ES Vitoria
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162686.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f3fe0f582fcf" tvg-name="Globo TV Integracao Juiz de Fora" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Integracao Juiz de Fora
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162682.m3u8
+#EXTINF:-1 tvg-id="globo:globo-0b6dc86b423a" tvg-name="Globo TV Integracao Uberaba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Integracao Uberaba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83401.m3u8
+#EXTINF:-1 tvg-id="globo:globo-c02c4d16157e" tvg-name="Globo TV Integracao Uberlandia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Integracao Uberlandia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162694.m3u8
+#EXTINF:-1 tvg-id="globo:globo-28664f58c0f4" tvg-name="Globo TV Liberal Belém" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Liberal Belém
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83506.m3u8
+#EXTINF:-1 tvg-id="globo:globo-19ad7dac9bbf" tvg-name="Globo TV Mirante Cocais" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Mirante Cocais
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162783.m3u8
+#EXTINF:-1 tvg-id="globo:globo-4928c31b1aad" tvg-name="Globo TV Mirante São Luís" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Mirante São Luís
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83498.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2a04c402ed44" tvg-name="Globo TV Morena MS" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Morena MS
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83479.m3u8
+#EXTINF:-1 tvg-id="globo:globo-2cfeffe96737" tvg-name="Globo TV Rio Sul" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Rio Sul
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83499.m3u8
+#EXTINF:-1 tvg-id="globo:globo-3d4a6ab5399b" tvg-name="Globo TV Santa Cruz" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Santa Cruz
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/284945.m3u8
+#EXTINF:-1 tvg-id="globo:globo-d260fa6f2fed" tvg-name="Globo TV Sergipe Aracaju" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Sergipe Aracaju
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147427.m3u8
+#EXTINF:-1 tvg-id="globo:globo-8288b4ab6686" tvg-name="Globo TV Subae" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Subae
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162779.m3u8
+#EXTINF:-1 tvg-id="globo:globo-7af421c5ba3c" tvg-name="Globo TV Tem Bauru" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Tem Bauru
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162737.m3u8
+#EXTINF:-1 tvg-id="globo:globo-5235d516b77e" tvg-name="Globo TV Tem Itapetininga" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Tem Itapetininga
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8
+#EXTINF:-1 tvg-id="globo:globo-544cf7a87782" tvg-name="Globo TV Tem Sorocaba" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Tem Sorocaba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/152579.m3u8
+#EXTINF:-1 tvg-id="globo:globo-63ee1689afb1" tvg-name="Globo TV Tem São José do Rio Preto" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Tem São José do Rio Preto
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162679.m3u8
+#EXTINF:-1 tvg-id="globo:globo-e0ba0503dbe7" tvg-name="Globo TV Tribuna Santos" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Tribuna Santos
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/150150.m3u8
+#EXTINF:-1 tvg-id="globo:globo-965aeccd44eb" tvg-name="Globo TV Vanguarda S.J. dos Campos" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Vanguarda S.J. dos Campos
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/140741.m3u8
+#EXTINF:-1 tvg-id="globo:globo-858cf6691024" tvg-name="Globo TV Vanguarda Taubate" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Vanguarda Taubate
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169521.m3u8
+#EXTINF:-1 tvg-id="globo:globo-f740318f1263" tvg-name="Globo TV Verdes Mares Ceará" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo TV Verdes Mares Ceará
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83507.m3u8
+#EXTINF:-1 tvg-id="globo:globo-1fc22b3527e3" tvg-name="Globo Verdes Mares Cariri" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV aberta" content-type="stream",Globo Verdes Mares Cariri
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162711.m3u8
+#EXTINF:-1 tvg-id="record:record-70ce871f8a3d" tvg-name="Record" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147667.m3u8
+#EXTINF:-1 tvg-id="record:record-cfd3e96358f4" tvg-name="Record BA Itapoan" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record BA Itapoan
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/163692.m3u8
+#EXTINF:-1 tvg-id="record:record-53e1556fba61" tvg-name="Record Bauru" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Bauru
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8
+#EXTINF:-1 tvg-id="record:record-84c8c2f081b4" tvg-name="Record Belém" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Belém
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8
+#EXTINF:-1 tvg-id="record:record-a9ab2eeadbab" tvg-name="Record Brasília" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Brasília
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8
+#EXTINF:-1 tvg-id="record:record-af4cd1283831" tvg-name="Record Cabralia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Cabralia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/164593.m3u8
+#EXTINF:-1 tvg-id="record:record-54df90c7cee9" tvg-name="Record Campinas" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Campinas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162764.m3u8
+#EXTINF:-1 tvg-id="record:record-cd556d0c7edc" tvg-name="Record Campos Dos Goytacazes" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Campos Dos Goytacazes
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8
+#EXTINF:-1 tvg-id="record:record-4b9d04e8ff1f" tvg-name="Record Curitiba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Curitiba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351575.m3u8
+#EXTINF:-1 tvg-id="record:record-176d7315df35" tvg-name="Record Florianópolis" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Florianópolis
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8
+#EXTINF:-1 tvg-id="record:record-765cb68ef4db" tvg-name="Record Fortaleza" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Fortaleza
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351579.m3u8
+#EXTINF:-1 tvg-id="record:record-84bd73e064c6" tvg-name="Record Goias" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Goias
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8
+#EXTINF:-1 tvg-id="record:record-3e7d7d16dff4" tvg-name="Record Guaíba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Guaíba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351581.m3u8
+#EXTINF:-1 tvg-id="record:record-0546a0a08ff3" tvg-name="Record Interior SP" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Interior SP
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8
+#EXTINF:-1 tvg-id="record:record-4f11757d07b5" tvg-name="Record Litoral Vale do Parnaíba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Litoral Vale do Parnaíba
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162667.m3u8
+#EXTINF:-1 tvg-id="record:record-20441d1d13b5" tvg-name="Record Manaus" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Manaus
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8
+#EXTINF:-1 tvg-id="record:record-b06c02fb737d" tvg-name="Record Minas" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Minas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8
+#EXTINF:-1 tvg-id="record:record-32d17a8d7d4b" tvg-name="Record Paranaíba de Uberlândia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Paranaíba de Uberlândia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162762.m3u8
+#EXTINF:-1 tvg-id="record:record-19026f2ca1f3" tvg-name="Record Recife" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Recife
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351584.m3u8
+#EXTINF:-1 tvg-id="record:record-b42e15b0a52e" tvg-name="Record Ribeirão Preto" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Ribeirão Preto
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8
+#EXTINF:-1 tvg-id="record:record-ec1a05938650" tvg-name="Record RIC" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record RIC
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83796.m3u8
+#EXTINF:-1 tvg-id="record:record-96321cae7624" tvg-name="Record Rio Preto" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Rio Preto
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8
+#EXTINF:-1 tvg-id="record:record-2c5735716e9f" tvg-name="Record RJ" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record RJ
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8
+#EXTINF:-1 tvg-id="record:record-e44210e91fb0" tvg-name="Record RS" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record RS
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/165435.m3u8
+#EXTINF:-1 tvg-id="record:record-68f4282d6185" tvg-name="Record Santos e Vale" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Santos e Vale
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351588.m3u8
+#EXTINF:-1 tvg-id="record:record-d80909a032a0" tvg-name="Record SIC TV Rondônia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record SIC TV Rondônia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8
+#EXTINF:-1 tvg-id="record:record-388499a1d6c1" tvg-name="Record SP" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record SP
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8
+#EXTINF:-1 tvg-id="record:record-76ca2f3e54c3" tvg-name="Record TV Atalaia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record TV Atalaia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83780.m3u8
+#EXTINF:-1 tvg-id="record:record-07a3a804b78e" tvg-name="Record TV Cidade Ceará" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record TV Cidade Ceará
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/288606.m3u8
+#EXTINF:-1 tvg-id="record:record-b6591c340648" tvg-name="Record TV MT" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record TV MT
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83496.m3u8
+#EXTINF:-1 tvg-id="record:record-bde3dc4cf796" tvg-name="Record TV Vila Real" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record TV Vila Real
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83520.m3u8
+#EXTINF:-1 tvg-id="record:record-7b797c75ddf1" tvg-name="Record Vitória" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV aberta" content-type="stream",Record Vitória
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8
+#EXTINF:-1 tvg-id="redetv:principal" tvg-name="RedeTV!" tvg-logo="https://moobitv.com.br/uploads/00b7004060dbc66d522181596ee584d9.webp" group-title="TV aberta" content-type="stream",RedeTV!
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-64087abe6d4b" tvg-name="SBT" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169533.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-cce5b66a9777" tvg-name="SBT Amazonas" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Amazonas
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289012.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-b6060cd5548a" tvg-name="SBT Brasília" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Brasília
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-df63df9e7458" tvg-name="SBT Interior" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Interior
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/169525.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-0b4118d6fa57" tvg-name="SBT Para" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Para
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289001.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-ab71266d93a3" tvg-name="SBT Piaui" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Piaui
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289011.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-59d4f3b50ff8" tvg-name="SBT Rede Massa" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Rede Massa
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-8de8c4b8c081" tvg-name="SBT Riberão Preto" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Riberão Preto
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-6fce0f5f421d" tvg-name="SBT RJ" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT RJ
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-14b0acf62370" tvg-name="SBT RN" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT RN
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289002.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-7f6abf1aa960" tvg-name="SBT RS" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT RS
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/162798.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-1a168d5d6783" tvg-name="SBT SCC" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT SCC
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289003.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-1e847297911b" tvg-name="SBT Serra Dourada" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT Serra Dourada
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289006.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-94287a8b7b2d" tvg-name="SBT SP" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT SP
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-2afe632a77b9" tvg-name="SBT São Luis Maranhão" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT São Luis Maranhão
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-c5eef2bbc11d" tvg-name="SBT TV Alterosa MG" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT TV Alterosa MG
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/142101.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-1f48ac9851c6" tvg-name="SBT TV Aratu Bahia" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT TV Aratu Bahia
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289008.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-cb9252361795" tvg-name="SBT TV Difusora Caxias" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT TV Difusora Caxias
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-fed4ecddf2ec" tvg-name="SBT TV Jangadeiro Ceará" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT TV Jangadeiro Ceará
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289005.m3u8
+#EXTINF:-1 tvg-id="sbt:sbt-29158773ced6" tvg-name="SBT TV Jornal Recife" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV aberta" content-type="stream",SBT TV Jornal Recife
+#EXTSIZE: medium
+#EXTGRP:TV aberta
+http://offthesun.net:80/live/Q95xJg/7gkKXe/289010.m3u8
+#EXTINF:-1 tvg-id="awtv:principal" tvg-name="AWTV" tvg-logo="https://moobitv.com.br/uploads/91110179e89709245e975c7adb92646a.webp" group-title="Variedades" content-type="stream",AWTV
+#EXTSIZE: medium
+#EXTGRP:Variedades
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="tv-carioca:principal" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="Variedades" content-type="stream",TV Carioca
+#EXTSIZE: medium
+#EXTGRP:Variedades
+https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8
