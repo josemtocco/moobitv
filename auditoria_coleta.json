@@ -14,6 +14,12 @@
       "hasMore": true
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=&kids=0&page=1",
+      "status": 200,
+      "items": 14,
+      "hasMore": false
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=series&category=&kids=0&page=1",
       "status": 200,
       "items": 4,
@@ -23,12 +29,6 @@
       "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=&kids=0&page=1",
       "status": 200,
       "items": 23,
-      "hasMore": false
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=&kids=0&page=1",
-      "status": 200,
-      "items": 14,
       "hasMore": false
     },
     {
@@ -44,6 +44,12 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Agroneg%C3%B3cio&kids=0&page=1",
+      "status": 200,
+      "items": 3,
+      "hasMore": false
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=A%C3%A7%C3%A3o&kids=0&page=1",
       "status": 200,
       "items": 1,
@@ -56,21 +62,9 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Agroneg%C3%B3cio&kids=0&page=1",
-      "status": 200,
-      "items": 3,
-      "hasMore": false
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Aventura&kids=0&page=1",
       "status": 200,
       "items": 3,
-      "hasMore": false
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Canais+abertos&kids=0&page=1",
-      "status": 200,
-      "items": 23,
       "hasMore": false
     },
     {
@@ -80,9 +74,9 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Educa%C3%A7%C3%A3o&kids=0&page=1",
+      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Canais+abertos&kids=0&page=1",
       "status": 200,
-      "items": 2,
+      "items": 23,
       "hasMore": false
     },
     {
@@ -92,15 +86,15 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Entrevistas&kids=0&page=1",
+      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Educa%C3%A7%C3%A3o&kids=0&page=1",
       "status": 200,
       "items": 2,
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Fic%C3%A7%C3%A3o+cient%C3%ADfica&kids=0&page=1",
+      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Entrevistas&kids=0&page=1",
       "status": 200,
-      "items": 1,
+      "items": 2,
       "hasMore": false
     },
     {
@@ -116,9 +110,21 @@
       "hasMore": false
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Fic%C3%A7%C3%A3o+cient%C3%ADfica&kids=0&page=1",
+      "status": 200,
+      "items": 1,
+      "hasMore": false
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Infantil&kids=0&page=1",
       "status": 200,
       "items": 1,
+      "hasMore": false
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Not%C3%ADcias&kids=0&page=1",
+      "status": 200,
+      "items": 3,
       "hasMore": false
     },
     {
@@ -131,12 +137,6 @@
       "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Regional&kids=0&page=1",
       "status": 200,
       "items": 2,
-      "hasMore": false
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=all&category=Not%C3%ADcias&kids=0&page=1",
-      "status": 200,
-      "items": 3,
       "hasMore": false
     },
     {
@@ -164,6 +164,12 @@
       "hasMore": false
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=Educa%C3%A7%C3%A3o&kids=0&page=1",
+      "status": 200,
+      "items": 2,
+      "hasMore": false
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=Agroneg%C3%B3cio&kids=0&page=1",
       "status": 200,
       "items": 3,
@@ -176,9 +182,15 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=Educa%C3%A7%C3%A3o&kids=0&page=1",
+      "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=Regional&kids=0&page=1",
       "status": 200,
       "items": 2,
+      "hasMore": false
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=TV+aberta&kids=0&page=1",
+      "status": 200,
+      "items": 5,
       "hasMore": false
     },
     {
@@ -188,21 +200,9 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=Regional&kids=0&page=1",
-      "status": 200,
-      "items": 2,
-      "hasMore": false
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=P%C3%BAblicos&kids=0&page=1",
       "status": 200,
       "items": 4,
-      "hasMore": false
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=channel&category=TV+aberta&kids=0&page=1",
-      "status": 200,
-      "items": 5,
       "hasMore": false
     },
     {
@@ -230,15 +230,15 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=Anima%C3%A7%C3%A3o&kids=0&page=1",
-      "status": 200,
-      "items": 1,
-      "hasMore": false
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=Com%C3%A9dia&kids=0&page=1",
       "status": 200,
       "items": 2,
+      "hasMore": false
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=Anima%C3%A7%C3%A3o&kids=0&page=1",
+      "status": 200,
+      "items": 1,
       "hasMore": false
     },
     {
@@ -248,15 +248,15 @@
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=Fantasia&kids=0&page=1",
-      "status": 200,
-      "items": 1,
-      "hasMore": false
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=Fam%C3%ADlia&kids=0&page=1",
       "status": 200,
       "items": 10,
+      "hasMore": false
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/search?kind=movie&category=Fantasia&kids=0&page=1",
+      "status": 200,
+      "items": 1,
       "hasMore": false
     },
     {
@@ -272,13 +272,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=series&category=Entrevistas&kids=0&page=1",
+      "url": "https://moobitv.com.br/api/catalog/search?kind=series&category=Variedades&kids=0&page=1",
       "status": 200,
       "items": 2,
       "hasMore": false
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/search?kind=series&category=Variedades&kids=0&page=1",
+      "url": "https://moobitv.com.br/api/catalog/search?kind=series&category=Entrevistas&kids=0&page=1",
       "status": 200,
       "items": 2,
       "hasMore": false
@@ -296,12 +296,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/band",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/canal-do-boi",
       "status": 200,
       "items": 0,
@@ -314,13 +308,19 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/band",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/canal-rural",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cnn-brasil",
+      "url": "https://moobitv.com.br/api/catalog/canal-gov",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -332,7 +332,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/canal-gov",
+      "url": "https://moobitv.com.br/api/catalog/cnn-brasil",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -362,12 +362,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/record-news",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/redegazeta",
       "status": 200,
       "items": 0,
@@ -375,6 +369,12 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/sbt",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/record-news",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -404,13 +404,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/tv-escola",
+      "url": "https://moobitv.com.br/api/catalog/tv-cultura",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/tv-cultura",
+      "url": "https://moobitv.com.br/api/catalog/tv-escola",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -434,13 +434,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/familia-andersson-na-grecia",
+      "url": "https://moobitv.com.br/api/catalog/charlie-e-a-historia-de-um-brinquedo",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/charlie-e-a-historia-de-um-brinquedo",
+      "url": "https://moobitv.com.br/api/catalog/familia-andersson-na-grecia",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -470,13 +470,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/os-meninos-voadores",
+      "url": "https://moobitv.com.br/api/catalog/perdao-atraves-da-fe",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/perdao-atraves-da-fe",
+      "url": "https://moobitv.com.br/api/catalog/os-meninos-voadores",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -494,13 +494,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/um-chamado-de-esperanca",
+      "url": "https://moobitv.com.br/api/catalog/sophie",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/sophie",
+      "url": "https://moobitv.com.br/api/catalog/um-chamado-de-esperanca",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -512,13 +512,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/canal-bem-melhor",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier",
+      "url": "https://moobitv.com.br/api/catalog/canal-bem-melhor",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -536,13 +536,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -560,19 +560,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -584,13 +578,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e2",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e1",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -608,6 +596,18 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e1",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e2",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e3",
       "status": 200,
       "items": 0,
@@ -620,13 +620,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e6",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e5",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e5",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e6",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -644,13 +644,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e10",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e9",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -680,12 +680,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e2",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t1-e15",
       "status": 200,
       "items": 0,
@@ -693,6 +687,12 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e1",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -710,13 +710,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e6",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e4",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t2-e6",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -788,13 +788,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e4",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e3",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -812,13 +812,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e8",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e7",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e7",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e8",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -836,13 +836,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e12",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e11",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e11",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t3-e12",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -872,12 +872,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e4",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e2",
       "status": 200,
       "items": 0,
@@ -885,6 +879,12 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e3",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -908,13 +908,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e9",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e8",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e8",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t4-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -968,13 +968,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e4",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e3",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -992,25 +992,25 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e8",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e7",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e10",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e8",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e9",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t5-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1052,13 +1052,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e3",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e2",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1094,13 +1094,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e10",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e9",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1112,19 +1112,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e12",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e13",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e15",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e12",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1136,13 +1130,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e1",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t6-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e3",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1154,7 +1148,19 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e3",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e4",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e5",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1172,19 +1178,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e5",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e8",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1196,19 +1190,25 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e10",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e11",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e12",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e13",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e13",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t7-e12",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1226,13 +1226,19 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e1",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e2",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e4",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1250,19 +1256,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e4",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e7",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e6",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e7",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1292,19 +1292,25 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e13",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e12",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e13",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e14",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1317,12 +1323,6 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e2",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t8-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1358,6 +1358,12 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e9",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e8",
       "status": 200,
       "items": 0,
@@ -1370,25 +1376,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e9",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e11",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e12",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1400,13 +1388,19 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e15",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e11",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2",
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e14",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/atualizando-com-missilene-xavier-403-t9-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1424,19 +1418,25 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1568,12 +1568,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t1-e14",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t1-e12",
       "status": 200,
       "items": 0,
@@ -1581,6 +1575,12 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t1-e13",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t1-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1640,13 +1640,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e9",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e10",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1659,6 +1659,18 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e12",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e13",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1682,7 +1694,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t2-e13",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1700,18 +1712,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e2",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e3",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e6",
       "status": 200,
       "items": 0,
@@ -1724,13 +1724,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e9",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e8",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e8",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1748,13 +1748,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e14",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e15",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e12",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1766,7 +1760,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e12",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1778,13 +1772,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e2",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t3-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e4",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1796,19 +1790,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e8",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e7",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e6",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1820,13 +1802,31 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e10",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e8",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e6",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e9",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e7",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1844,19 +1844,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e14",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e13",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e1",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t4-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1868,7 +1862,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e5",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e1",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1886,7 +1886,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e2",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e5",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1904,13 +1904,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e9",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e8",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e8",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1934,7 +1934,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e15",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e13",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -1946,13 +1946,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e13",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e1",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t5-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2018,13 +2018,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e13",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e12",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e12",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e13",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2036,25 +2036,25 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e1",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e3",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t6-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e1",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e2",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2090,13 +2090,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e9",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e10",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t7-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2132,12 +2132,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e3",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e1",
       "status": 200,
       "items": 0,
@@ -2150,25 +2144,13 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e3",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e4",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e7",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e6",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e8",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2180,19 +2162,37 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e6",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e7",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e8",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e11",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e10",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e10",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e11",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2210,13 +2210,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e14",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e15",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t8-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2229,6 +2229,12 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e2",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2247,12 +2253,6 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e6",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2300,19 +2300,25 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e14",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e1",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e2",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2330,19 +2336,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t9-e14",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e6",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e5",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e6",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2355,6 +2355,12 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e8",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2390,7 +2396,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e15",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t11-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2402,7 +2408,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t11-e2",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2576,7 +2582,7 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t13-e1",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t13-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2588,13 +2594,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t13-e3",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t13-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t13-e4",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t13-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2750,13 +2756,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e1",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t14-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t14-e15",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2786,12 +2792,6 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e7",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e6",
       "status": 200,
       "items": 0,
@@ -2804,13 +2804,19 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e9",
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e7",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t15-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2840,25 +2846,25 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e2",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e4",
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e2",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e5",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2912,19 +2918,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e14",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e15",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t2-e1",
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t1-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -2936,13 +2936,19 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t2-e4",
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t2-e1",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t2-e3",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t2-e4",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -3020,13 +3026,19 @@
       "hasMore": null
     },
     {
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e2",
+      "status": 200,
+      "items": 0,
+      "hasMore": null
+    },
+    {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e3",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e2",
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e5",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -3045,12 +3057,6 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e7",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e5",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -3086,13 +3092,13 @@
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e14",
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e13",
       "status": 200,
       "items": 0,
       "hasMore": null
     },
     {
-      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e13",
+      "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t3-e14",
       "status": 200,
       "items": 0,
       "hasMore": null
@@ -3105,12 +3111,6 @@
     },
     {
       "url": "https://moobitv.com.br/api/catalog/podfalar-com-marcos-soares-59-t4-e1",
-      "status": 200,
-      "items": 0,
-      "hasMore": null
-    },
-    {
-      "url": "https://moobitv.com.br/api/catalog/cafe-com-selinho-168-t10-e9",
       "status": 200,
       "items": 0,
       "hasMore": null
