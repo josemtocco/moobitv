@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-19T12:10:09.016507+00:00",
+  "time": "2026-12-19T17:06:46.170293+00:00",
   "complete": true,
   "catalogue_items": 471,
   "channel_titles": 23,
   "signals_found": 147,
   "urls_tested": 384,
   "url_status": {
-    "inconclusivo": 378,
-    "tocando": 6
+    "inconclusivo": 377,
+    "tocando": 7
   },
   "signals_in_state": 147,
   "signal_status": {
-    "inconclusivo": 141,
-    "tocando": 6
+    "inconclusivo": 140,
+    "tocando": 7
   },
   "playlist_entries": 293,
   "excluded_items": 448,
