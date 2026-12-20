@@ -1,6 +1,6 @@
 {
   "summary": {
-    "time": "2026-12-19T21:19:53.903198+00:00",
+    "time": "2026-12-20T05:02:13.922651+00:00",
     "complete": true,
     "catalogue_items": 471,
     "channel_titles": 23,
@@ -181,7 +181,7 @@
   "checks": {
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162556.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.743989+00:00",
+      "checked_at": "2026-12-20T05:02:06.346508+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -189,23 +189,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162557.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.743555+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140815.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.744054+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/152570.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.743900+00:00",
+      "checked_at": "2026-12-20T05:02:06.346090+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -213,7 +197,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147461.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.744110+00:00",
+      "checked_at": "2026-12-20T05:02:06.346661+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140815.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.346588+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/152570.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.346407+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -221,39 +221,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162810.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.781024+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140939.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.792361+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.769746+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/142027.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.811156+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140987.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.801465+00:00",
+      "checked_at": "2026-12-20T05:02:06.401137+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -261,7 +229,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83533.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.790553+00:00",
+      "checked_at": "2026-12-20T05:02:06.404258+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -269,7 +237,39 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162811.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.788891+00:00",
+      "checked_at": "2026-12-20T05:02:06.402421+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.397832+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140939.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.405514+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140987.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.417184+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/142027.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.422081+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -277,7 +277,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/150349.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.817321+00:00",
+      "checked_at": "2026-12-20T05:02:06.428742+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -285,15 +285,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162795.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.836757+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.833575+00:00",
+      "checked_at": "2026-12-20T05:02:06.441806+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -301,15 +293,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162794.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.838441+00:00",
+      "checked_at": "2026-12-20T05:02:06.449645+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147569.m3u8": {
+    "https://offthesun.net/live/Q95xJg/7gkKXe/83306.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.853163+00:00",
+      "checked_at": "2026-12-20T05:02:06.432928+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -317,7 +309,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83562.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.843548+00:00",
+      "checked_at": "2026-12-20T05:02:06.461646+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -325,31 +317,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147460.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.843876+00:00",
+      "checked_at": "2026-12-20T05:02:06.464470+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83510.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147569.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.862521+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151058.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.866408+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83569.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.869145+00:00",
+      "checked_at": "2026-12-20T05:02:06.470125+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -357,23 +333,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83461.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.862283+00:00",
+      "checked_at": "2026-12-20T05:02:06.480603+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162709.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83510.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.881507+00:00",
+      "checked_at": "2026-12-20T05:02:06.483947+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147389.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83569.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.874390+00:00",
+      "checked_at": "2026-12-20T05:02:06.499415+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151058.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.488080+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -381,7 +365,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147388.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.875680+00:00",
+      "checked_at": "2026-12-20T05:02:06.505721+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147389.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.500413+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162709.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.517081+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -389,7 +389,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162710.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.888675+00:00",
+      "checked_at": "2026-12-20T05:02:06.522847+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -397,31 +397,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162708.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.888839+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/132027.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.904758+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83644.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.905011+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147392.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.910521+00:00",
+      "checked_at": "2026-12-20T05:02:06.523591+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -429,7 +405,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/132028.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.896278+00:00",
+      "checked_at": "2026-12-20T05:02:06.535585+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/132027.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.541040+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83644.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.544140+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147392.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.554636+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -437,31 +437,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147391.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.918507+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.929477+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83564.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.944329+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147396.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.945253+00:00",
+      "checked_at": "2026-12-20T05:02:06.562445+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -469,15 +445,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/154000.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.933637+00:00",
+      "checked_at": "2026-12-20T05:02:06.570818+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83503.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83564.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.962119+00:00",
+      "checked_at": "2026-12-20T05:02:06.583113+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83455.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.566411+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -485,23 +469,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147395.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.956533+00:00",
+      "checked_at": "2026-12-20T05:02:06.588964+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147396.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.968168+00:00",
+      "checked_at": "2026-12-20T05:02:06.588358+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147370.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83503.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.975349+00:00",
+      "checked_at": "2026-12-20T05:02:06.592259+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -509,7 +493,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83504.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.964439+00:00",
+      "checked_at": "2026-12-20T05:02:06.594738+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83550.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.609840+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -517,15 +509,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147371.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.968310+00:00",
+      "checked_at": "2026-12-20T05:02:06.610150+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83515.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147370.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.986999+00:00",
+      "checked_at": "2026-12-20T05:02:06.614777+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -533,7 +525,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162804.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.981898+00:00",
+      "checked_at": "2026-12-20T05:02:06.616484+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83515.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.631067+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -541,7 +541,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83549.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.988936+00:00",
+      "checked_at": "2026-12-20T05:02:06.631503+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -549,63 +549,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83514.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.995573+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83434.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:43.996833+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165432.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.011115+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162812.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.021403+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.027397+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162717.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.033648+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/284490.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.027146+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151322.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.041370+00:00",
+      "checked_at": "2026-12-20T05:02:06.634968+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -613,7 +557,63 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83516.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.020132+00:00",
+      "checked_at": "2026-12-20T05:02:06.653979+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165432.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.653668+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83434.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.639731+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/284490.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.670913+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162812.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.667416+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.673034+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162717.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.677425+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151322.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.680824+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -621,15 +621,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162707.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.048102+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147406.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.054190+00:00",
+      "checked_at": "2026-12-20T05:02:06.693241+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -637,7 +629,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162706.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.042718+00:00",
+      "checked_at": "2026-12-20T05:02:06.692276+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -645,7 +637,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162705.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.049617+00:00",
+      "checked_at": "2026-12-20T05:02:06.694058+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147406.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.709503+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -653,7 +653,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162785.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.071138+00:00",
+      "checked_at": "2026-12-20T05:02:06.710335+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -661,31 +661,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162784.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.072774+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162712.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.076986+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/150156.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.082228+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.078453+00:00",
+      "checked_at": "2026-12-20T05:02:06.715633+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -693,15 +669,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147407.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.074143+00:00",
+      "checked_at": "2026-12-20T05:02:06.716329+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/150157.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/150156.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.088382+00:00",
+      "checked_at": "2026-12-20T05:02:06.736080+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.732599+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162712.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.730446+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -709,15 +701,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/164591.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.093743+00:00",
+      "checked_at": "2026-12-20T05:02:06.751660+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165439.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/150157.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.094864+00:00",
+      "checked_at": "2026-12-20T05:02:06.751294+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -725,23 +717,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/165440.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.093987+00:00",
+      "checked_at": "2026-12-20T05:02:06.752007+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165439.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.100278+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83565.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.105886+00:00",
+      "checked_at": "2026-12-20T05:02:06.758280+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -749,31 +733,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162674.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.099810+00:00",
+      "checked_at": "2026-12-20T05:02:06.773008+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147375.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83491.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.112758+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.119381+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162790.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.125133+00:00",
+      "checked_at": "2026-12-20T05:02:06.773442+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -781,7 +749,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162792.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.102094+00:00",
+      "checked_at": "2026-12-20T05:02:06.778744+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83565.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.792099+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147375.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.792651+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162790.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.809551+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -789,23 +781,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147374.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.115053+00:00",
+      "checked_at": "2026-12-20T05:02:06.805869+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83567.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162791.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.131105+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83489.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.137488+00:00",
+      "checked_at": "2026-12-20T05:02:06.809190+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -813,15 +797,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147377.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.131382+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.143858+00:00",
+      "checked_at": "2026-12-20T05:02:06.825091+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -829,15 +805,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147376.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.131816+00:00",
+      "checked_at": "2026-12-20T05:02:06.827007+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83567.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.152374+00:00",
+      "checked_at": "2026-12-20T05:02:06.816294+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.833983+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83489.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.832183+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -845,7 +837,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147670.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.148102+00:00",
+      "checked_at": "2026-12-20T05:02:06.835126+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -853,7 +845,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147410.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.149473+00:00",
+      "checked_at": "2026-12-20T05:02:06.840968+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.850621+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -861,23 +861,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/193334.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.159947+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162714.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.180466+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147411.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.179883+00:00",
+      "checked_at": "2026-12-20T05:02:06.856184+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -885,23 +869,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/126115.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.177348+00:00",
+      "checked_at": "2026-12-20T05:02:06.860907+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162715.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162714.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.195962+00:00",
+      "checked_at": "2026-12-20T05:02:06.874952+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147412.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147411.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.211706+00:00",
+      "checked_at": "2026-12-20T05:02:06.869000+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -909,7 +893,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162771.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.205601+00:00",
+      "checked_at": "2026-12-20T05:02:06.881901+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162715.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.876959+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -917,39 +909,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162789.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.211360+00:00",
+      "checked_at": "2026-12-20T05:02:06.887598+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162777.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147412.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.232717+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162775.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.222356+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147379.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.250192+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162718.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.259319+00:00",
+      "checked_at": "2026-12-20T05:02:06.888772+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -957,7 +925,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83500.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.217372+00:00",
+      "checked_at": "2026-12-20T05:02:06.896193+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162775.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.908761+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162777.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.914711+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -965,23 +949,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147380.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.242699+00:00",
+      "checked_at": "2026-12-20T05:02:06.917118+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162719.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147379.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.268170+00:00",
+      "checked_at": "2026-12-20T05:02:06.926692+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162718.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.276065+00:00",
+      "checked_at": "2026-12-20T05:02:06.933813+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -989,15 +973,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147413.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.273119+00:00",
+      "checked_at": "2026-12-20T05:02:06.945530+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/152922.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162719.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.299270+00:00",
+      "checked_at": "2026-12-20T05:02:06.937442+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1005,7 +989,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/151324.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.298168+00:00",
+      "checked_at": "2026-12-20T05:02:06.952712+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/152922.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.953129+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1013,7 +1005,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83333.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.301976+00:00",
+      "checked_at": "2026-12-20T05:02:06.959830+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1021,7 +1013,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83438.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.315166+00:00",
+      "checked_at": "2026-12-20T05:02:06.960045+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147726.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.952074+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1029,7 +1029,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/165433.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.319228+00:00",
+      "checked_at": "2026-12-20T05:02:06.967687+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1037,15 +1037,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83579.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.332083+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162761.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.337702+00:00",
+      "checked_at": "2026-12-20T05:02:06.968806+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1053,7 +1045,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162803.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.335723+00:00",
+      "checked_at": "2026-12-20T05:02:06.974608+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1061,7 +1053,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147414.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.318885+00:00",
+      "checked_at": "2026-12-20T05:02:06.967180+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162761.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:06.979938+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1069,7 +1069,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/154680.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.343040+00:00",
+      "checked_at": "2026-12-20T05:02:06.981998+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1077,7 +1077,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/86690.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.344842+00:00",
+      "checked_at": "2026-12-20T05:02:06.992551+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1085,15 +1085,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/86691.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.344485+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.368295+00:00",
+      "checked_at": "2026-12-20T05:02:06.989368+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1101,7 +1093,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147415.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.366009+00:00",
+      "checked_at": "2026-12-20T05:02:07.000339+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1109,15 +1101,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83611.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.380180+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147382.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.388649+00:00",
+      "checked_at": "2026-12-20T05:02:07.015420+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1125,63 +1109,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/154096.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.370912+00:00",
+      "checked_at": "2026-12-20T05:02:07.014281+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147381.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147382.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.394492+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/287471.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.416692+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/287472.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.410055+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162793.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.427070+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.424806+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147417.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.444823+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/163693.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.452291+00:00",
+      "checked_at": "2026-12-20T05:02:07.021602+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1189,7 +1125,63 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147416.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.408474+00:00",
+      "checked_at": "2026-12-20T05:02:07.036107+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147381.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.030972+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83462.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.014028+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/287471.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.060613+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/287472.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.054397+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147417.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.074986+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162793.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.069514+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83497.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.065323+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1197,7 +1189,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/163694.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.471563+00:00",
+      "checked_at": "2026-12-20T05:02:07.087364+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/163693.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.081359+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1205,15 +1205,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/152928.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.470056+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162734.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.491279+00:00",
+      "checked_at": "2026-12-20T05:02:07.086489+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1221,15 +1213,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/152927.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.482731+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162683.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.499357+00:00",
+      "checked_at": "2026-12-20T05:02:07.097175+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1237,7 +1221,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/165434.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.490824+00:00",
+      "checked_at": "2026-12-20T05:02:07.099627+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162734.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.100305+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162683.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.114917+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1245,15 +1245,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162554.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.507107+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.521707+00:00",
+      "checked_at": "2026-12-20T05:02:07.118959+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1261,15 +1253,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162723.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.514441+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83502.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.537165+00:00",
+      "checked_at": "2026-12-20T05:02:07.135166+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1277,7 +1261,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162685.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.508239+00:00",
+      "checked_at": "2026-12-20T05:02:07.128435+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83459.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.140420+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83502.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.152180+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1285,15 +1285,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83568.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.539600+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147385.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.556745+00:00",
+      "checked_at": "2026-12-20T05:02:07.159668+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1301,23 +1293,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147384.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.557048+00:00",
+      "checked_at": "2026-12-20T05:02:07.168517+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147385.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.562897+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83289.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.569411+00:00",
+      "checked_at": "2026-12-20T05:02:07.165445+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1325,7 +1309,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83298.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.562015+00:00",
+      "checked_at": "2026-12-20T05:02:07.174646+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.183164+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83289.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.186820+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1333,7 +1333,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83493.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.574403+00:00",
+      "checked_at": "2026-12-20T05:02:07.188643+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1341,15 +1341,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/154280.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.580129+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147387.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.582352+00:00",
+      "checked_at": "2026-12-20T05:02:07.200289+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1357,63 +1349,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/86705.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.595838+00:00",
+      "checked_at": "2026-12-20T05:02:07.205815+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147386.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147387.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.590700+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147418.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.603303+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.607808+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162704.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.614489+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162703.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.610081+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147419.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.636990+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162699.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.637244+00:00",
+      "checked_at": "2026-12-20T05:02:07.204468+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1421,7 +1365,63 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/86704.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.601421+00:00",
+      "checked_at": "2026-12-20T05:02:07.211773+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147386.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.205327+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147418.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.214961+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.218283+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162703.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.224625+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162704.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.233890+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162699.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.240055+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147419.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.238125+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1429,23 +1429,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162698.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.655191+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162722.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.661709+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162721.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.660852+00:00",
+      "checked_at": "2026-12-20T05:02:07.242844+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1453,15 +1437,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147420.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.659194+00:00",
+      "checked_at": "2026-12-20T05:02:07.246112+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162787.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162722.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.674967+00:00",
+      "checked_at": "2026-12-20T05:02:07.259717+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1469,7 +1453,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83270.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.667372+00:00",
+      "checked_at": "2026-12-20T05:02:07.261288+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162787.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.277166+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1477,15 +1469,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83642.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.686038+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147405.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.702786+00:00",
+      "checked_at": "2026-12-20T05:02:07.277680+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1493,7 +1477,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147404.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.703786+00:00",
+      "checked_at": "2026-12-20T05:02:07.283737+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162721.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.256831+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147405.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.283198+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1501,7 +1501,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/339235.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.716095+00:00",
+      "checked_at": "2026-12-20T05:02:07.289128+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1509,15 +1509,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/153908.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.737482+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.730419+00:00",
+      "checked_at": "2026-12-20T05:02:07.302894+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1525,15 +1517,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147421.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.716830+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83590.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.745505+00:00",
+      "checked_at": "2026-12-20T05:02:07.292637+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1541,15 +1525,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162752.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.748160+00:00",
+      "checked_at": "2026-12-20T05:02:07.317298+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162751.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83590.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.750677+00:00",
+      "checked_at": "2026-12-20T05:02:07.309704+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162696.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.301765+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1557,47 +1549,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/140943.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.770136+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147369.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.777550+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162749.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.794111+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147728.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.797471+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83313.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.804477+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83508.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.803902+00:00",
+      "checked_at": "2026-12-20T05:02:07.324376+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1605,63 +1557,55 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147368.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.784351+00:00",
+      "checked_at": "2026-12-20T05:02:07.330663+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162746.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162751.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.813222+00:00",
+      "checked_at": "2026-12-20T05:02:07.323901+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162749.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.810818+00:00",
+      "checked_at": "2026-12-20T05:02:07.336454+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162672.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147369.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.820513+00:00",
+      "checked_at": "2026-12-20T05:02:07.327921+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162691.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83313.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.836957+00:00",
+      "checked_at": "2026-12-20T05:02:07.345035+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/139482.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147728.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.842801+00:00",
+      "checked_at": "2026-12-20T05:02:07.340984+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162692.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83508.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.836772+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147422.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.849618+00:00",
+      "checked_at": "2026-12-20T05:02:07.342148+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1669,23 +1613,47 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162673.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.819650+00:00",
+      "checked_at": "2026-12-20T05:02:07.368116+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162687.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162746.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.856197+00:00",
+      "checked_at": "2026-12-20T05:02:07.367830+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162684.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162672.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.862443+00:00",
+      "checked_at": "2026-12-20T05:02:07.374581+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.367390+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/139482.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.397445+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162691.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.389585+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1693,7 +1661,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162688.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.855820+00:00",
+      "checked_at": "2026-12-20T05:02:07.406061+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162687.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.411513+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162692.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.383626+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1701,7 +1685,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162686.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.861882+00:00",
+      "checked_at": "2026-12-20T05:02:07.417708+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147422.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.405699+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162684.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.422641+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1709,15 +1709,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147408.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.869141+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147401.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.880634+00:00",
+      "checked_at": "2026-12-20T05:02:07.423334+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1725,7 +1717,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162682.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.881746+00:00",
+      "checked_at": "2026-12-20T05:02:07.442706+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1733,23 +1725,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162681.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.886817+00:00",
+      "checked_at": "2026-12-20T05:02:07.443444+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147424.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147401.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.889830+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83205.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.901393+00:00",
+      "checked_at": "2026-12-20T05:02:07.425814+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1757,7 +1741,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83401.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.891265+00:00",
+      "checked_at": "2026-12-20T05:02:07.458472+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147424.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.454405+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83205.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.471799+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1765,7 +1765,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162697.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.919199+00:00",
+      "checked_at": "2026-12-20T05:02:07.475512+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1773,7 +1773,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162694.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.927813+00:00",
+      "checked_at": "2026-12-20T05:02:07.478259+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1781,15 +1781,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83381.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.902441+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83506.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.936315+00:00",
+      "checked_at": "2026-12-20T05:02:07.472812+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1797,31 +1789,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162760.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.933795+00:00",
+      "checked_at": "2026-12-20T05:02:07.480825+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147394.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83506.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.957272+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162744.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.936794+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147393.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.963357+00:00",
+      "checked_at": "2026-12-20T05:02:07.485266+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1829,15 +1805,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83649.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.956166+00:00",
+      "checked_at": "2026-12-20T05:02:07.499622+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162720.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162744.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.973518+00:00",
+      "checked_at": "2026-12-20T05:02:07.492861+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147394.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.503420+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147393.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.507855+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1845,15 +1837,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162783.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.970735+00:00",
+      "checked_at": "2026-12-20T05:02:07.522741+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162742.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162720.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.980267+00:00",
+      "checked_at": "2026-12-20T05:02:07.545521+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1861,7 +1853,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83498.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.975103+00:00",
+      "checked_at": "2026-12-20T05:02:07.546486+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1869,23 +1861,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147398.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.980373+00:00",
+      "checked_at": "2026-12-20T05:02:07.551996+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83479.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162742.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.991258+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162733.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.996500+00:00",
+      "checked_at": "2026-12-20T05:02:07.548401+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1893,7 +1877,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147397.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.986760+00:00",
+      "checked_at": "2026-12-20T05:02:07.564258+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162733.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.573682+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83479.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.570668+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1901,7 +1901,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147400.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:44.997453+00:00",
+      "checked_at": "2026-12-20T05:02:07.582402+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1909,15 +1909,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147399.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.003135+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162782.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.015753+00:00",
+      "checked_at": "2026-12-20T05:02:07.590560+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1925,7 +1917,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83499.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.015512+00:00",
+      "checked_at": "2026-12-20T05:02:07.596960+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1933,15 +1925,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147425.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.021019+00:00",
+      "checked_at": "2026-12-20T05:02:07.608463+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/284944.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162782.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.040146+00:00",
+      "checked_at": "2026-12-20T05:02:07.600341+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1949,7 +1941,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147426.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.039761+00:00",
+      "checked_at": "2026-12-20T05:02:07.617847+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1957,7 +1949,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/284945.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.032403+00:00",
+      "checked_at": "2026-12-20T05:02:07.616096+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/284944.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.622254+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1965,23 +1965,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147427.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.046786+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83775.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.048972+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83460.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.048462+00:00",
+      "checked_at": "2026-12-20T05:02:07.632472+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1989,7 +1973,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162779.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.054147+00:00",
+      "checked_at": "2026-12-20T05:02:07.645111+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83775.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.640851+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83460.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.637320+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -1997,15 +1997,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83546.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.057167+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162736.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.064583+00:00",
+      "checked_at": "2026-12-20T05:02:07.654356+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2013,7 +2005,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162737.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.060428+00:00",
+      "checked_at": "2026-12-20T05:02:07.659142+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2021,31 +2013,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162750.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.060196+00:00",
+      "checked_at": "2026-12-20T05:02:07.658315+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162736.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.075340+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162679.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.080685+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162678.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.081326+00:00",
+      "checked_at": "2026-12-20T05:02:07.660336+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2053,7 +2029,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83652.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.070228+00:00",
+      "checked_at": "2026-12-20T05:02:07.668381+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.673344+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162679.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.677850+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162678.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.685072+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2061,7 +2061,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162466.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.087713+00:00",
+      "checked_at": "2026-12-20T05:02:07.693650+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2069,39 +2069,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162680.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.086282+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83654.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.093964+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147372.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.099959+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147373.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.099451+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/150150.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.105998+00:00",
+      "checked_at": "2026-12-20T05:02:07.690879+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2109,7 +2077,39 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/152579.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.088000+00:00",
+      "checked_at": "2026-12-20T05:02:07.700297+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147373.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.709152+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83654.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.707409+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/150150.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.723085+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147372.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.713922+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2117,15 +2117,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83655.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.112698+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140740.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.119466+00:00",
+      "checked_at": "2026-12-20T05:02:07.733322+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2133,23 +2125,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/150151.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.106447+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83656.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.125736+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169522.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.131781+00:00",
+      "checked_at": "2026-12-20T05:02:07.724494+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2157,15 +2133,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/140741.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.117742+00:00",
+      "checked_at": "2026-12-20T05:02:07.736939+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169520.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140740.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.137915+00:00",
+      "checked_at": "2026-12-20T05:02:07.741188+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83656.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.742947+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2173,47 +2157,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/169521.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.130845+00:00",
+      "checked_at": "2026-12-20T05:02:07.755610+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162741.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169522.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.155167+00:00",
+      "checked_at": "2026-12-20T05:02:07.760501+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83657.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169520.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.156426+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147403.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.161115+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147402.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.165105+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162711.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.167353+00:00",
+      "checked_at": "2026-12-20T05:02:07.762150+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2221,7 +2181,47 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83507.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.138199+00:00",
+      "checked_at": "2026-12-20T05:02:07.763650+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162741.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.778921+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147403.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.782645+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162711.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.791130+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147402.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.784862+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83657.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.781539+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2229,63 +2229,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162743.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.172785+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.196936+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "https://offthesun.net/live/Q95xJg/7gkKXe/165441.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.186169+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162663.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.205027+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151036.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.207341+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83613.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.212431+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147658.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.214028+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147657.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.221289+00:00",
+      "checked_at": "2026-12-20T05:02:07.798412+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2293,31 +2237,55 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162702.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.173542+00:00",
+      "checked_at": "2026-12-20T05:02:07.805001+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147655.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162663.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.246435+00:00",
+      "checked_at": "2026-12-20T05:02:07.825288+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162665.m3u8": {
+    "https://offthesun.net/live/Q95xJg/7gkKXe/165441.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.253335+00:00",
+      "checked_at": "2026-12-20T05:02:07.805650+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/163692.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83468.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.247916+00:00",
+      "checked_at": "2026-12-20T05:02:07.819996+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151036.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.832278+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83613.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.833299+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147658.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.837304+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2325,7 +2293,39 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147667.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.221872+00:00",
+      "checked_at": "2026-12-20T05:02:07.852806+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147657.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.852031+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147655.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.858144+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/163692.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.859691+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162665.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.870827+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2333,31 +2333,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/169528.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.260491+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351572.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.268178+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.267476+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162769.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.283201+00:00",
+      "checked_at": "2026-12-20T05:02:07.873555+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2365,7 +2341,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147650.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.264533+00:00",
+      "checked_at": "2026-12-20T05:02:07.876592+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.876941+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2373,23 +2357,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.277117+00:00",
+      "checked_at": "2026-12-20T05:02:07.899287+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162768.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162769.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.294267+00:00",
+      "checked_at": "2026-12-20T05:02:07.901310+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351572.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.297771+00:00",
+      "checked_at": "2026-12-20T05:02:07.890325+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2397,31 +2381,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/165428.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.304770+00:00",
+      "checked_at": "2026-12-20T05:02:07.918001+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169518.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162768.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.319735+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/164593.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.326210+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147669.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.328947+00:00",
+      "checked_at": "2026-12-20T05:02:07.906713+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2429,15 +2397,39 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162765.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.318527+00:00",
+      "checked_at": "2026-12-20T05:02:07.924495+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162764.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/157301.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.344789+00:00",
+      "checked_at": "2026-12-20T05:02:07.917462+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169518.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.926875+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147669.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.938079+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/164593.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.932954+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2445,23 +2437,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/157300.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.349534+00:00",
+      "checked_at": "2026-12-20T05:02:07.954577+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351573.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162764.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.373710+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.377135+00:00",
+      "checked_at": "2026-12-20T05:02:07.948643+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2469,7 +2453,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/157298.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.360247+00:00",
+      "checked_at": "2026-12-20T05:02:07.954945+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351574.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.968726+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2477,7 +2469,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351575.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.382172+00:00",
+      "checked_at": "2026-12-20T05:02:07.972328+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351573.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.968310+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2485,7 +2485,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351576.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.391606+00:00",
+      "checked_at": "2026-12-20T05:02:07.976380+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2493,15 +2493,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351578.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.403426+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351580.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.411632+00:00",
+      "checked_at": "2026-12-20T05:02:07.983283+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2509,23 +2501,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351579.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.406903+00:00",
+      "checked_at": "2026-12-20T05:02:07.983483+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351580.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.439285+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162766.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.439550+00:00",
+      "checked_at": "2026-12-20T05:02:07.988743+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2533,7 +2517,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.401115+00:00",
+      "checked_at": "2026-12-20T05:02:07.980960+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162766.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:07.998896+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2541,23 +2533,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162767.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.448499+00:00",
+      "checked_at": "2026-12-20T05:02:08.003712+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351582.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83252.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.462118+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.480333+00:00",
+      "checked_at": "2026-12-20T05:02:07.990604+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2565,7 +2549,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147656.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.449076+00:00",
+      "checked_at": "2026-12-20T05:02:08.022312+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.031520+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2573,7 +2565,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351581.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.455818+00:00",
+      "checked_at": "2026-12-20T05:02:08.028874+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351582.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.030650+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2581,7 +2581,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162669.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.486797+00:00",
+      "checked_at": "2026-12-20T05:02:08.042812+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2589,87 +2589,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83465.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.516997+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162667.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.490975+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169517.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.526400+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147668.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.523534+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/152650.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.549078+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.548590+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162762.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.567008+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147660.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.566819+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/247611.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.572860+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351583.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.583553+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.591021+00:00",
+      "checked_at": "2026-12-20T05:02:08.057830+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2677,7 +2597,71 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162668.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.507949+00:00",
+      "checked_at": "2026-12-20T05:02:08.055671+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147668.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.076796+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169517.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.089275+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162667.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.047196+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147652.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.095234+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162762.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.120326+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/152650.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.113092+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147660.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.119021+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351583.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.135857+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2685,15 +2669,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351584.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.588797+00:00",
+      "checked_at": "2026-12-20T05:02:08.141957+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/247611.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.607062+00:00",
+      "checked_at": "2026-12-20T05:02:08.126306+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.161923+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2701,15 +2693,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351586.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.598206+00:00",
+      "checked_at": "2026-12-20T05:02:08.163370+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83678.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.613193+00:00",
+      "checked_at": "2026-12-20T05:02:08.169728+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2717,39 +2709,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83796.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.605810+00:00",
+      "checked_at": "2026-12-20T05:02:08.164063+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162969.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83678.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.620730+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.616403+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147664.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.631413+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165435.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.649910+00:00",
+      "checked_at": "2026-12-20T05:02:08.173522+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2757,23 +2725,39 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/163031.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.630671+00:00",
+      "checked_at": "2026-12-20T05:02:08.197770+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351587.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/157157.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.659532+00:00",
+      "checked_at": "2026-12-20T05:02:08.189152+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147665.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162969.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.649755+00:00",
+      "checked_at": "2026-12-20T05:02:08.189565+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147664.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.205909+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165435.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.209307+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2781,31 +2765,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/162770.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.656830+00:00",
+      "checked_at": "2026-12-20T05:02:08.213579+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147665.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.670291+00:00",
+      "checked_at": "2026-12-20T05:02:08.207983+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83780.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/351587.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.678565+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83696.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.672511+00:00",
+      "checked_at": "2026-12-20T05:02:08.217469+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2813,15 +2789,31 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351588.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.669974+00:00",
+      "checked_at": "2026-12-20T05:02:08.221887+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83520.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.696544+00:00",
+      "checked_at": "2026-12-20T05:02:08.232581+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83780.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.241061+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83696.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.236639+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2829,7 +2821,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/288606.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.686287+00:00",
+      "checked_at": "2026-12-20T05:02:08.241933+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2837,7 +2829,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83496.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.686775+00:00",
+      "checked_at": "2026-12-20T05:02:08.250130+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2845,7 +2837,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.717825+00:00",
+      "checked_at": "2026-12-20T05:02:08.259629+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2853,39 +2845,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83804.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.709002+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.730924+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.752607+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.772554+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140653.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.787964+00:00",
+      "checked_at": "2026-12-20T05:02:08.256195+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2893,15 +2853,47 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/351590.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.727792+00:00",
+      "checked_at": "2026-12-20T05:02:08.267253+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151040.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83520.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.800884+00:00",
+      "checked_at": "2026-12-20T05:02:08.252688+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "https://offthesun.net/live/Q95xJg/7gkKXe/83309.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.273594+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "https://offthesun.net/live/Q95xJg/7gkKXe/83253.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.278349+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83476.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.296584+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/140653.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.306312+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2909,15 +2901,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/169523.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.810412+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147677.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.833928+00:00",
+      "checked_at": "2026-12-20T05:02:08.322747+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2925,7 +2909,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/169533.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.824504+00:00",
+      "checked_at": "2026-12-20T05:02:08.337638+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/151040.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.317394+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147677.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.343158+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2933,15 +2933,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147676.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.846924+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.858746+00:00",
+      "checked_at": "2026-12-20T05:02:08.343456+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2949,23 +2941,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289012.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.850017+00:00",
+      "checked_at": "2026-12-20T05:02:08.357969+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169525.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83474.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.892436+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289001.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.902913+00:00",
+      "checked_at": "2026-12-20T05:02:08.362180+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2973,15 +2957,23 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/165431.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.878365+00:00",
+      "checked_at": "2026-12-20T05:02:08.373804+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/169525.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.911705+00:00",
+      "checked_at": "2026-12-20T05:02:08.378271+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289001.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.379828+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -2989,23 +2981,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289011.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.908958+00:00",
+      "checked_at": "2026-12-20T05:02:08.392912+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.921739+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83517.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.946756+00:00",
+      "checked_at": "2026-12-20T05:02:08.399117+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3013,7 +2997,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/83513.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.938172+00:00",
+      "checked_at": "2026-12-20T05:02:08.422192+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83517.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.441907+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3021,39 +3013,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/165438.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.952450+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162798.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.958253+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162797.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.964149+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/163268.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.979271+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.984832+00:00",
+      "checked_at": "2026-12-20T05:02:08.463595+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3061,7 +3021,47 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289002.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.956273+00:00",
+      "checked_at": "2026-12-20T05:02:08.481854+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162798.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.497814+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/162797.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.523151+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/163268.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.545859+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.561798+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.406983+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3069,15 +3069,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289003.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.990239+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289006.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:45.992712+00:00",
+      "checked_at": "2026-12-20T05:02:08.569582+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3085,15 +3077,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/142101.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.003084+00:00",
+      "checked_at": "2026-12-20T05:02:08.598583+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83495.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289006.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.011079+00:00",
+      "checked_at": "2026-12-20T05:02:08.571480+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3101,15 +3093,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/283909.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.024513+00:00",
+      "checked_at": "2026-12-20T05:02:08.608962+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
       "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
     },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/83495.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.047998+00:00",
+      "checked_at": "2026-12-20T05:02:08.604498+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3117,7 +3109,15 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289008.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.038464+00:00",
+      "checked_at": "2026-12-20T05:02:08.614658+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:08.625407+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3125,7 +3125,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289005.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.055849+00:00",
+      "checked_at": "2026-12-20T05:02:08.630770+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3133,7 +3133,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/289010.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.064533+00:00",
+      "checked_at": "2026-12-20T05:02:08.635193+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3141,7 +3141,7 @@
     },
     "http://offthesun.net:80/live/Q95xJg/7gkKXe/147727.m3u8": {
       "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:46.082988+00:00",
+      "checked_at": "2026-12-20T05:02:08.660028+00:00",
       "frames": 0,
       "http": 403,
       "content_type": "text/html; charset=UTF-8",
@@ -3149,82 +3149,7 @@
     },
     "https://awtv.nuvemplay.live/hls/stream.m3u8": {
       "status": "tocando",
-      "checked_at": "2026-12-19T21:19:43.744161+00:00",
-      "frames": 12,
-      "http": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "ffmpeg_exit": 0,
-      "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
-    },
-    "https://canalgov-stream.ebc.com.br/index.m3u8": {
-      "status": "tocando",
-      "checked_at": "2026-12-19T21:19:43.805818+00:00",
-      "frames": 12,
-      "http": 200,
-      "content_type": "application/x-mpegURL",
-      "ffmpeg_exit": 0,
-      "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165443.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:48.088322+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147732.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:48.098290+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:48.118843+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:48.126096+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/195183.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:48.135303+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147738.m3u8": {
-      "status": "inconclusivo",
-      "checked_at": "2026-12-19T21:19:48.144983+00:00",
-      "frames": 0,
-      "http": 403,
-      "content_type": "text/html; charset=UTF-8",
-      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
-    },
-    "https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8": {
-      "status": "tocando",
-      "checked_at": "2026-12-19T21:19:46.091838+00:00",
-      "frames": 12,
-      "http": 200,
-      "content_type": "application/vnd.apple.mpegurl",
-      "ffmpeg_exit": 0,
-      "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
-    },
-    "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8": {
-      "status": "tocando",
-      "checked_at": "2026-12-19T21:19:45.731897+00:00",
+      "checked_at": "2026-12-20T05:02:06.346732+00:00",
       "frames": 12,
       "http": 200,
       "content_type": "application/vnd.apple.mpegurl",
@@ -3233,16 +3158,64 @@
     },
     "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8": {
       "status": "tocando",
-      "checked_at": "2026-12-19T21:19:43.817625+00:00",
+      "checked_at": "2026-12-20T05:02:06.429721+00:00",
       "frames": 12,
       "http": 200,
       "content_type": "application/vnd.apple.mpegurl",
       "ffmpeg_exit": 0,
       "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
     },
-    "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8": {
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/165443.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:10.078941+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147732.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:10.105366+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/183762.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:10.111474+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/149353.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:10.133127+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/195183.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:10.139641+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "http://offthesun.net:80/live/Q95xJg/7gkKXe/147738.m3u8": {
+      "status": "inconclusivo",
+      "checked_at": "2026-12-20T05:02:10.160056+00:00",
+      "frames": 0,
+      "http": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "reason": "HTTP 403: acesso/rede/servidor; não conta como inatividade"
+    },
+    "https://cdn-tiva-video03-logicahost-com-br.smartplay.pe/cariocainternacional1/cariocainternacional1/playlist.m3u8": {
       "status": "tocando",
-      "checked_at": "2026-12-19T21:19:47.608822+00:00",
+      "checked_at": "2026-12-20T05:02:08.666079+00:00",
       "frames": 12,
       "http": 200,
       "content_type": "application/vnd.apple.mpegurl",
@@ -3251,10 +3224,37 @@
     },
     "https://tvbrasil-stream.ebc.com.br/index.m3u8": {
       "status": "tocando",
-      "checked_at": "2026-12-19T21:19:46.064818+00:00",
+      "checked_at": "2026-12-20T05:02:08.636433+00:00",
       "frames": 12,
       "http": 200,
       "content_type": "application/x-mpegURL",
+      "ffmpeg_exit": 0,
+      "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
+    },
+    "https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8": {
+      "status": "tocando",
+      "checked_at": "2026-12-20T05:02:08.275135+00:00",
+      "frames": 12,
+      "http": 200,
+      "content_type": "application/vnd.apple.mpegurl",
+      "ffmpeg_exit": 0,
+      "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
+    },
+    "https://canalgov-stream.ebc.com.br/index.m3u8": {
+      "status": "tocando",
+      "checked_at": "2026-12-20T05:02:06.420197+00:00",
+      "frames": 12,
+      "http": 200,
+      "content_type": "application/x-mpegURL",
+      "ffmpeg_exit": 0,
+      "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
+    },
+    "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8": {
+      "status": "tocando",
+      "checked_at": "2026-12-20T05:02:09.300432+00:00",
+      "frames": 12,
+      "http": 200,
+      "content_type": "application/vnd.apple.mpegurl",
       "ffmpeg_exit": 0,
       "reason": "vídeo decodificado por FFmpeg; áudio/TV não verificados"
     }
