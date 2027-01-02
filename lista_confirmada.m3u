@@ -12,10 +12,6 @@ https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTSIZE: medium
 #EXTGRP:Canais abertos
 https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
-#EXTINF:-1 tvg-id="redegazeta:principal" tvg-name="Rede Gazeta" tvg-logo="https://moobitv.com.br/uploads/158de0ec0643f23f17a9871574bbedd5.webp" group-title="Canais abertos" content-type="stream",Rede Gazeta
-#EXTSIZE: medium
-#EXTGRP:Canais abertos
-https://painel.redegazetabrasil.com.br/hls/canal1/index.m3u8
 #EXTINF:-1 tvg-id="tv-brasil:principal" tvg-name="TV brasil" tvg-logo="https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp" group-title="Canais abertos" content-type="stream",TV brasil
 #EXTSIZE: medium
 #EXTGRP:Canais abertos
